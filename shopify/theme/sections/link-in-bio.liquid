@@ -1,0 +1,53 @@
+<div class="lib">
+  <a class="logo" href="{{ routes.root_url }}">{% render 'logo' %}</a>
+  <p class="lib__tag">{{ section.settings.tagline | escape }}</p>
+  {%- if section.settings.cta_label != blank -%}<a class="btn btn-primary btn-block" href="{{ section.settings.cta_link }}">{{ section.settings.cta_label | escape }}</a>{%- endif -%}
+
+  {%- if section.settings.kits.size > 0 -%}
+    <h2>Kits</h2>
+    <ul class="lib__list">
+      {%- for p in section.settings.kits -%}
+        <li><a class="lib__item" href="{{ p.url }}?utm_source=bio">
+          {{ p.featured_media | image_url: width: 128 | image_tag: loading: 'lazy', alt: '' }}
+          <div><strong>{{ p.title | escape }}</strong><span>{% render 'bundle-savings', product: p, style: 'text' %}</span></div>
+          <div class="lib__price">{{ p.price | money }}</div>
+        </a></li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+
+  {%- if section.settings.products.size > 0 -%}
+    <h2>Our picks</h2>
+    <ul class="lib__list">
+      {%- for p in section.settings.products -%}
+        <li><a class="lib__item" href="{{ p.url }}?utm_source=bio">
+          {{ p.featured_media | image_url: width: 128 | image_tag: loading: 'lazy', alt: '' }}
+          <div><strong>{{ p.title | escape }}</strong><span>{{ p.type | escape }}</span></div>
+          <div class="lib__price">{{ p.price | money }}</div>
+        </a></li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+
+  <a class="btn btn-secondary btn-block" href="{{ routes.all_products_collection_url }}">Shop everything</a>
+  <div class="socials" style="margin-top:24px">
+    {%- assign socials = 'instagram,tiktok,facebook,youtube,pinterest,x' | split: ',' -%}
+    {%- for s in socials -%}
+      {%- assign key = 'social_' | append: s -%}
+      {%- if settings[key] != blank -%}<a href="{{ settings[key] }}" target="_blank" rel="noopener" aria-label="{{ shop.name }} on {{ s | capitalize }}">{% render 'icon', name: s %}</a>{%- endif -%}
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Link in bio",
+  "settings": [
+    { "type": "text", "id": "tagline", "label": "Tagline", "default": "Ready before you turn the key." },
+    { "type": "text", "id": "cta_label", "label": "Top button", "default": "Shop Winter Essentials" },
+    { "type": "url", "id": "cta_link", "label": "Top button link" },
+    { "type": "product_list", "id": "kits", "label": "Kits", "limit": 3 },
+    { "type": "product_list", "id": "products", "label": "Top products", "limit": 8 }
+  ]
+}
+{% endschema %}

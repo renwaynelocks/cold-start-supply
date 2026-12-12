@@ -1,0 +1,31 @@
+{%- layout none -%}
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Your {{ shop.name }} gift card</title>
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'vendor/qrcode.js' | shopify_asset_url }}" defer></script>
+  {{ content_for_header }}
+</head>
+<body>
+  <main class="lib">
+    <span class="logo" style="justify-content:center">{% render 'logo' %}</span>
+    <h1>{{ gift_card.initial_value | money }} gift card</h1>
+    {%- if gift_card.expired or gift_card.enabled == false -%}<p class="notice notice--warn">This gift card is no longer active.</p>{%- endif -%}
+    <p>Balance: <strong>{{ gift_card.balance | money }}</strong></p>
+    <p>Code: <strong style="font-size:1.4rem;letter-spacing:.1em">{{ gift_card.code | format_code }}</strong></p>
+    <div id="QrCode" data-identifier="{{ gift_card.qr_identifier }}" style="display:flex;justify-content:center;margin:16px 0"></div>
+    <a class="btn btn-primary" href="{{ shop.url }}">Shop now</a>
+    {%- if gift_card.pass_url -%}<p style="margin-top:16px"><a href="{{ gift_card.pass_url }}">Add to Apple Wallet</a></p>{%- endif -%}
+  </main>
+  <script>
+    window.addEventListener('load', function () {
+      var el = document.getElementById('QrCode');
+      if (window.QRCode && el) new QRCode(el, { text: el.dataset.identifier, width: 120, height: 120 });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<section class="section section--navy" aria-labelledby="why-h-{{ section.id }}">
+  <div class="container">
+    <h2 id="why-h-{{ section.id }}" style="color:#fff">{{ section.settings.heading | escape }}</h2>
+    <div class="why">
+      {%- for block in section.blocks -%}
+        <div class="why__item" {{ block.shopify_attributes }}>
+          {% render 'icon', name: block.settings.icon %}
+          <h3>{{ block.settings.title | escape }}</h3>
+          <p>{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Why Cold Start",
+  "max_blocks": 3,
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "Why Cold Start" }],
+  "blocks": [
+    {
+      "type": "reason", "name": "Reason",
+      "settings": [
+        { "type": "select", "id": "icon", "label": "Icon", "options": [{ "value": "tested", "label": "Tested" }, { "value": "truck", "label": "Shipping" }, { "value": "returns", "label": "Returns" }], "default": "tested" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "richtext", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [{
+    "name": "Why Cold Start",
+    "blocks": [
+      { "type": "reason", "settings": { "icon": "tested", "title": "Tested before we sell", "text": "<p>We order samples and use them on real cars before anything goes in the store. If it fails, it doesn't get listed. Each product page shows what we did.</p>" } },
+      { "type": "reason", "settings": { "icon": "truck", "title": "US shipping", "text": "<p>We ship to US addresses. Delivery takes [X–Y business days] after the order leaves our warehouse. Free over $50. Tracking with every order.</p>" } },
+      { "type": "reason", "settings": { "icon": "returns", "title": "30-day returns", "text": "<p>Changed your mind? You have 30 days from delivery. Damaged, defective or wrong item? We pay for the return shipping.</p>" } }
+    ]
+  }]
+}
+{% endschema %}

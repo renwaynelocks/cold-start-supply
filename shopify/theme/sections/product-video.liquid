@@ -1,0 +1,24 @@
+{%- assign video_url = product.metafields.custom.video_url.value -%}
+<section class="section section--ice" aria-labelledby="video-h-{{ section.id }}">
+  <div class="container" style="max-width:820px">
+    <h2 id="video-h-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+    {%- assign video_media = product.media | where: 'media_type', 'video' | first -%}
+    {%- if video_media -%}
+      <div class="video-slot">{{ video_media | video_tag: controls: true, preload: 'metadata', playsinline: true }}</div>
+    {%- elsif video_url != blank -%}
+      <div class="video-slot" data-video-url="{{ video_url | escape }}">
+        <button type="button" class="video-slot__ph" style="background:none;border:0;color:inherit" data-video-play>{% render 'icon', name: 'play' %}<strong>Play video</strong></button>
+      </div>
+    {%- else -%}
+      <div class="video-slot"><div class="video-slot__ph">{% render 'icon', name: 'play' %}<strong>Video coming soon</strong></div></div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product video",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "See it work" }],
+  "presets": [{ "name": "Product video" }]
+}
+{% endschema %}

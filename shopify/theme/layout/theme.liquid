@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1F33">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- if settings.favicon != blank -%}
+    <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 64, height: 64 }}">
+  {%- endif -%}
+  <title>
+    {{ page_title }}
+    {%- if current_tags %} – {{ current_tags | join: ', ' }}{% endif -%}
+    {%- if current_page != 1 %} – Page {{ current_page }}{% endif -%}
+    {%- unless page_title contains shop.name %} | {{ shop.name }}{% endunless -%}
+  </title>
+  {%- if page_description -%}
+    <meta name="description" content="{{ page_description | escape }}">
+  {%- endif -%}
+  {%- if template.suffix == 'landing' or template.name == 'cart' or template.name == 'search' -%}
+    <meta name="robots" content="noindex">
+  {%- endif -%}
+
+  {% render 'meta-tags' %}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;600;700&display=swap">
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+
+  {%- comment -%} TRACKING SLOTS: see snippets/tracking.liquid {%- endcomment -%}
+  {% render 'tracking' %}
+
+  {{ content_for_header }}
+
+  {%- if template.name == 'product' -%}{% render 'product-schema', product: product %}{%- endif -%}
+  {%- if template.name == 'index' -%}
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":{{ shop.name | json }},"url":{{ shop.url | json }},"email":{{ settings.contact_email | json }}}
+    </script>
+  {%- endif -%}
+</head>
+
+{%- liquid
+  assign minimal = false
+  if template.suffix == 'landing' or template.suffix == 'links'
+    assign minimal = true
+  endif
+-%}
+<body class="template-{{ template.name }}{% if template.suffix %} template-{{ template.suffix }}{% endif %}"{% if minimal %} data-chrome="minimal"{% endif %}>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  {%- if minimal -%}
+    {%- if template.suffix == 'landing' -%}
+      <header class="site-header"><div class="container" style="justify-content:center"><a class="logo" href="{{ routes.root_url }}">{% render 'logo' %}</a></div></header>
+    {%- endif -%}
+  {%- else -%}
+    {% section 'season-banner' %}
+    {% section 'header' %}
+  {%- endif -%}
+
+  <main id="main" role="main">
+    {{ content_for_layout }}
+  </main>
+
+  {% section 'footer' %}
+  {% render 'cart-drawer' %}
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</body>
+</html>

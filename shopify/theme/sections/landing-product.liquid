@@ -1,0 +1,47 @@
+{%- comment -%}
+  Single-product landing page for social links. Assign a product to the "product.landing" template,
+  then link to /products/HANDLE?view=landing  (keeps the normal product page as the canonical URL).
+{%- endcomment -%}
+{%- liquid
+  assign current_variant = product.selected_or_first_available_variant
+  assign benefits = product.metafields.custom.benefits.value | newline_to_br | split: '<br />'
+  assign video_media = product.media | where: 'media_type', 'video' | first
+-%}
+<div class="lp" data-product-section data-landing>
+  <div style="margin-top:16px">
+    {%- if video_media -%}
+      <div class="video-slot video-slot--vertical">{{ video_media | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false }}</div>
+    {%- elsif product.featured_media -%}
+      <div class="video-slot video-slot--vertical">{{ product.featured_media | image_url: width: 900 | image_tag: loading: 'eager', style: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover' }}</div>
+    {%- endif -%}
+  </div>
+  <h1>{{ product.title | escape }}</h1>
+  <p class="lp__price"><span data-price>{{ current_variant.price | money }}</span> {% render 'bundle-savings', product: product, style: 'pill' %}</p>
+  <ul class="benefits">
+    {%- for b in benefits limit: 3 -%}{%- assign b = b | strip -%}{%- if b != blank -%}<li>{% render 'icon', name: 'check' %}<span>{{ b }}</span></li>{%- endif -%}{%- endfor -%}
+  </ul>
+  {%- form 'product', product, id: 'product-form', data-product-form: '' -%}
+    <input type="hidden" name="id" value="{{ current_variant.id }}" data-variant-id>
+    <input type="hidden" name="quantity" value="1" data-qty>
+    {%- unless product.has_only_default_variant -%}
+      {%- for option in product.options_with_values -%}
+        <fieldset class="variant-group" style="text-align:center">
+          <legend style="margin:0 auto 8px">{{ option.name | escape }}</legend>
+          <div class="pills" style="justify-content:center">
+            {%- for value in option.values -%}
+              <label class="pill"><input type="radio" name="option{{ forloop.parentloop.index0 }}" data-option-index="{{ forloop.parentloop.index0 }}" value="{{ value | escape }}"{% if option.selected_value == value %} checked{% endif %}><span>{{ value | escape }}</span></label>
+            {%- endfor -%}
+          </div>
+        </fieldset>
+      {%- endfor -%}
+    {%- endunless -%}
+    {% render 'battery-safety', product: product %}
+    <p class="lp__fine">Free US shipping over {{ settings.free_shipping_threshold | times: 100 | money }}. Ships in {{ settings.processing_time }}. {{ settings.return_window_days }}-day returns. Sales tax calculated at checkout.<br><a href="{{ product.url }}">Full specs and FAQ</a></p>
+    <div class="lp-cta"><button class="btn btn-primary" type="submit" data-atc data-buy-now{% unless current_variant.available %} disabled{% endunless %}>Get yours · <span data-price>{{ current_variant.price | money }}</span></button></div>
+  {%- endform -%}
+</div>
+<script type="application/json" data-product-json>{{ product.variants | json }}</script>
+
+{% schema %}
+{ "name": "Landing product", "settings": [] }
+{% endschema %}

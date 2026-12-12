@@ -1,0 +1,46 @@
+<header class="site-header">
+  <div class="container">
+    <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">{% render 'icon', name: 'menu' %}</button>
+    <a class="logo" href="{{ routes.root_url }}">{% render 'logo', label: 'Cold Start Supply home' %}</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        {%- for link in section.settings.menu.links -%}
+          <li><a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn cart-toggle" href="{{ routes.cart_url }}" aria-label="Open cart" aria-controls="cart-drawer">
+        {% render 'icon', name: 'cart' %}
+        <span class="cart-count"{% if cart.item_count == 0 %} hidden{% endif %}>{{ cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav">
+  <div class="overlay is-open" data-close-nav></div>
+  <div class="mobile-nav__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="icon-btn" type="button" data-close-nav aria-label="Close menu">{% render 'icon', name: 'close' %}</button>
+    <ul>
+      {%- for link in section.settings.menu.links -%}
+        <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
+      {%- endfor -%}
+    </ul>
+    <p>
+      {%- for link in section.settings.secondary_menu.links -%}
+        <a href="{{ link.url }}">{{ link.title | escape }}</a>{% unless forloop.last %} · {% endunless %}
+      {%- endfor -%}
+    </p>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Main menu", "default": "main-menu", "info": "Winter, Roadside, Clean Cab, Protect, Bundles" },
+    { "type": "link_list", "id": "secondary_menu", "label": "Mobile help links", "info": "FAQ, Track order, Contact" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,4 @@
+<p><strong>Shipping:</strong> Orders leave our warehouse in {{ settings.processing_time }}. US delivery takes {{ settings.shipping_window }} after that. Free US shipping on orders over {{ settings.free_shipping_threshold | times: 100 | money }}; otherwise {{ settings.flat_shipping_rate | times: 100 | round | money }} flat.
+  {%- if shop.shipping_policy %} <a href="{{ shop.shipping_policy.url }}">Shipping Policy</a>{% endif %}</p>
+<p><strong>Returns:</strong> {{ settings.return_window_days }} days from delivery. {{ settings.return_shipping_text }}
+  {%- if shop.refund_policy %} <a href="{{ shop.refund_policy.url }}">Returns Policy</a>{% endif %}</p>

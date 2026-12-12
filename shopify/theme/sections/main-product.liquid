@@ -1,0 +1,133 @@
+{%- liquid
+  assign current_variant = product.selected_or_first_available_variant
+  assign parts = product.metafields.custom.bundle_components.value
+  assign benefits = product.metafields.custom.benefits.value | newline_to_br | split: '<br />'
+  assign specs = product.metafields.custom.specs.value | newline_to_br | split: '<br />'
+  assign tested = product.metafields.custom.how_we_tested.value | newline_to_br | split: '<br />'
+-%}
+<div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol>
+    <li><a href="{{ routes.root_url }}">Home</a></li>
+    {%- if collection -%}<li><a href="{{ collection.url }}">{{ collection.title | escape }}</a></li>{%- endif -%}
+    <li aria-current="page">{{ product.title | escape }}</li>
+  </ol></nav>
+
+  <div class="product" data-product-section>
+    <div class="product__gallery">
+      <div class="gallery__track" id="g-track" tabindex="0" aria-label="Product images">
+        {%- for media in product.media -%}
+          <div class="gallery__slide">
+            {%- if forloop.first -%}{%- assign img_loading = 'eager' -%}{%- else -%}{%- assign img_loading = 'lazy' -%}{%- endif -%}
+            {%- if media.media_type == 'image' -%}
+              {{ media | image_url: width: 1200 | image_tag: widths: '450, 700, 900, 1200', sizes: '(min-width: 960px) 55vw, 100vw', loading: img_loading }}
+            {%- else -%}
+              {{ media | media_tag: image_size: '1200x' }}
+            {%- endif -%}
+          </div>
+        {%- else -%}
+          <div class="gallery__slide">{{ 'product-1' | placeholder_svg_tag }}</div>
+        {%- endfor -%}
+      </div>
+      {%- if product.media.size > 1 -%}
+        <div class="gallery__thumbs">
+          {%- for media in product.media -%}
+            <button class="gallery__thumb" type="button" data-slide="{{ forloop.index0 }}" aria-label="Show image {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %}>
+              {{ media.preview_image | image_url: width: 144 | image_tag: loading: 'lazy', alt: '' }}
+            </button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div>
+      <div class="product__info">
+        {%- if collection -%}<span class="eyebrow">{{ collection.title | escape }}</span>{%- endif -%}
+        <h1>{{ product.title | escape }}</h1>
+        <div class="product__price" data-price>{{ current_variant.price | money }}</div>
+        <p class="product__tax">Sales tax calculated at checkout.</p>
+        <div class="product__short">{{ product.description }}</div>
+
+        {%- if benefits.size > 0 and benefits.first != blank -%}
+          <ul class="benefits">
+            {%- for b in benefits -%}{%- assign b = b | strip -%}{%- if b != blank -%}<li>{% render 'icon', name: 'check' %}<span>{{ b }}</span></li>{%- endif -%}{%- endfor -%}
+          </ul>
+        {%- endif -%}
+
+        {%- if parts -%}
+          {%- assign parts_total = 0 -%}
+          <div class="kit-contents">
+            <h3>What's in the kit</h3>
+            <ul>
+              {%- for part in parts -%}
+                {%- assign parts_total = parts_total | plus: part.price -%}
+                <li><a href="{{ part.url }}">{{ part.title | escape }}</a><span>{{ part.price | money }}</span></li>
+              {%- endfor -%}
+            </ul>
+            {%- assign savings = parts_total | minus: product.price -%}
+            <div class="kit-total"><span>Bought separately</span><span>{{ parts_total | money }}</span></div>
+            <div class="kit-total"><span>Kit price</span><strong>{{ product.price | money }}</strong></div>
+            {%- if savings > 0 -%}<div class="kit-total kit-save"><span>You save</span><span>{{ savings | money }}</span></div>{%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- form 'product', product, id: 'product-form', data-product-form: '' -%}
+          <input type="hidden" name="id" value="{{ current_variant.id }}" data-variant-id>
+          {%- unless product.has_only_default_variant -%}
+            {%- for option in product.options_with_values -%}
+              <fieldset class="variant-group">
+                <legend>{{ option.name | escape }}: <span data-option-label="{{ forloop.index0 }}">{{ option.selected_value | escape }}</span></legend>
+                <div class="pills">
+                  {%- for value in option.values -%}
+                    <label class="pill"><input type="radio" name="option{{ forloop.parentloop.index0 }}" data-option-index="{{ forloop.parentloop.index0 }}" value="{{ value | escape }}"{% if option.selected_value == value %} checked{% endif %}><span>{{ value | escape }}</span></label>
+                  {%- endfor -%}
+                </div>
+              </fieldset>
+            {%- endfor -%}
+          {%- endunless -%}
+          <div class="buy-row" id="buy-row">
+            <div class="qty"><button type="button" data-qty-dec aria-label="Decrease quantity">−</button><input name="quantity" type="number" inputmode="numeric" min="1" max="99" value="1" aria-label="Quantity" data-qty><button type="button" data-qty-inc aria-label="Increase quantity">+</button></div>
+            <button class="btn btn-primary" type="submit" name="add" data-atc{% unless current_variant.available %} disabled{% endunless %}>
+              {%- if current_variant.available -%}Add to cart{%- else -%}Sold out{%- endif -%}
+            </button>
+          </div>
+        {%- endform -%}
+
+        <ul class="assurances">
+          <li>{% render 'icon', name: 'truck' %}<span>Ships in {{ settings.processing_time }}. Free US shipping over {{ settings.free_shipping_threshold | times: 100 | money }}.</span></li>
+          <li>{% render 'icon', name: 'returns' %}<span>{{ settings.return_window_days }}-day returns.{% if shop.refund_policy %} <a href="{{ shop.refund_policy.url }}">See how</a>.{% endif %}</span></li>
+          <li>{% render 'icon', name: 'tested' %}<span>Gear we test before we sell.</span></li>
+        </ul>
+        {% render 'battery-safety', product: product %}
+      </div>
+
+      <section class="details" aria-label="Product details">
+        {%- if specs.size > 0 and specs.first != blank -%}
+          <details class="acc" open><summary>Specs</summary><div class="acc__body"><table class="specs"><tbody>
+            {%- for row in specs -%}
+              {%- assign cells = row | strip | split: ' | ' -%}
+              {%- if cells.size > 0 -%}<tr><th scope="row">{{ cells[0] }}</th><td>{{ cells[1] }}</td></tr>{%- endif -%}
+            {%- endfor -%}
+            <tr><th scope="row">SKU</th><td data-sku>{{ current_variant.sku }}</td></tr>
+          </tbody></table></div></details>
+        {%- endif -%}
+        {%- if tested.size > 0 and tested.first != blank -%}
+          <details class="acc"><summary>How we tested it</summary><div class="acc__body"><p>Gear we test before we sell. Here's what we did with this one.</p><ul class="tested-list">
+            {%- for t in tested -%}{%- assign t = t | strip -%}{%- if t != blank -%}<li>{{ t }}</li>{%- endif -%}{%- endfor -%}
+          </ul></div></details>
+        {%- endif -%}
+        <details class="acc"><summary>Shipping and returns</summary><div class="acc__body">{% render 'shipping-summary' %}</div></details>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="sticky-atc" id="sticky-atc" aria-hidden="true">
+  <div class="sticky-atc__info"><div class="sticky-atc__name">{{ product.title | escape }}</div><div class="sticky-atc__price" data-price>{{ current_variant.price | money }}</div></div>
+  <button class="btn btn-primary" type="button" id="sticky-btn" tabindex="-1">Add to cart</button>
+</div>
+
+<script type="application/json" data-product-json>{{ product.variants | json }}</script>
+
+{% schema %}
+{ "name": "Product", "settings": [] }
+{% endschema %}

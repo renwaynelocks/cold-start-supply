@@ -1,0 +1,31 @@
+{%- assign faq = product.metafields.custom.faq.value | newline_to_br | split: '<br />' -%}
+<section class="section" aria-labelledby="faq-h-{{ section.id }}">
+  <div class="container" style="max-width:820px">
+    <h2 id="faq-h-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+    <div class="details">
+      {%- for line in faq -%}
+        {%- assign qa = line | strip | split: ' | ' -%}
+        {%- if qa.size > 1 -%}
+          <details class="acc acc--q"><summary>{{ qa[0] }}</summary><div class="acc__body"><p>{{ qa[1] }}</p></div></details>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- for block in section.blocks -%}
+        <details class="acc acc--q" {{ block.shopify_attributes }}><summary>{{ block.settings.question | escape }}</summary><div class="acc__body">{{ block.settings.answer }}</div></details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product FAQ",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "Questions" }],
+  "blocks": [
+    { "type": "qa", "name": "Store-wide question", "settings": [
+      { "type": "text", "id": "question", "label": "Question" },
+      { "type": "richtext", "id": "answer", "label": "Answer" }
+    ] }
+  ],
+  "presets": [{ "name": "Product FAQ" }]
+}
+{% endschema %}

@@ -1,0 +1,19 @@
+{%- comment -%}
+  Real bundle savings = sum of component prices − bundle price. Never a compare-at price.
+  Usage: {% render 'bundle-savings', product: product, style: 'pill' %}   (style: pill | badge | text)
+{%- endcomment -%}
+{%- liquid
+  assign parts = product.metafields.custom.bundle_components.value
+  assign parts_total = 0
+  for part in parts
+    assign parts_total = parts_total | plus: part.price
+  endfor
+  assign savings = parts_total | minus: product.price
+-%}
+{%- if parts and savings > 0 -%}
+  {%- case style -%}
+    {%- when 'badge' -%}<span class="card__badge card__badge--save">Kit · Save {{ savings | money }}</span>
+    {%- when 'text' -%}<div class="card__save">{{ savings | money }} less than buying separately</div>
+    {%- else -%}<span class="save-pill">Save {{ savings | money }} vs. separately</span>
+  {%- endcase -%}
+{%- endif -%}

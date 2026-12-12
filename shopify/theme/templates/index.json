@@ -1,0 +1,119 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "button_1_link": "shopify://collections/winter-essentials",
+        "button_2_link": "shopify://collections/bundles"
+      }
+    },
+    "tiles": {
+      "type": "collection-tiles",
+      "settings": {},
+      "blocks": {
+        "t1": {
+          "type": "tile",
+          "settings": {
+            "collection": "winter-essentials",
+            "text": "Frost, snow and ice. Handled before your coffee cools."
+          }
+        },
+        "t2": {
+          "type": "tile",
+          "settings": {
+            "collection": "roadside-ready",
+            "text": "Flat tire, dead battery, dark shoulder. Covered."
+          }
+        },
+        "t3": {
+          "type": "tile",
+          "settings": {
+            "collection": "clean-cab",
+            "text": "Crumbs, wrappers and the void between the seats."
+          }
+        },
+        "t4": {
+          "type": "tile",
+          "settings": {
+            "collection": "protect-secure",
+            "text": "Small upgrades that keep things where they belong."
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    "featured": {
+      "type": "featured-products",
+      "settings": {
+        "products": [
+          "electric-ice-scraper",
+          "magnetic-snow-cover",
+          "jump-starter-air-compressor",
+          "cordless-tire-inflator",
+          "cordless-car-vacuum",
+          "window-breaker-seatbelt-cutter",
+          "cleaning-gel-kit",
+          "faraday-key-fob-pouch"
+        ]
+      }
+    },
+    "bundles": {
+      "type": "bundles",
+      "settings": {
+        "collection": "bundles"
+      }
+    },
+    "why": {
+      "type": "why-cold-start",
+      "settings": {},
+      "blocks": {
+        "r1": {
+          "type": "reason",
+          "settings": {
+            "icon": "tested",
+            "title": "Tested before we sell",
+            "text": "<p>We order samples and use them on real cars before anything goes in the store. If it fails, it doesn't get listed. Each product page shows what we did.</p>"
+          }
+        },
+        "r2": {
+          "type": "reason",
+          "settings": {
+            "icon": "truck",
+            "title": "US shipping",
+            "text": "<p>We ship to US addresses. Delivery takes [X\u2013Y business days] after the order leaves our warehouse. Free over $50. Tracking with every order.</p>"
+          }
+        },
+        "r3": {
+          "type": "reason",
+          "settings": {
+            "icon": "returns",
+            "title": "30-day returns",
+            "text": "<p>Changed your mind? You have 30 days from delivery. Damaged, defective or wrong item? We pay for the return shipping.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3"
+      ]
+    },
+    "signup": {
+      "type": "newsletter",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "tiles",
+    "featured",
+    "bundles",
+    "why",
+    "signup"
+  ]
+}

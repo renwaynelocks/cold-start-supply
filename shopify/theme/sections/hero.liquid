@@ -1,0 +1,38 @@
+<section class="hero" aria-labelledby="hero-h-{{ section.id }}">
+  <div class="hero__media">
+    {%- if section.settings.image -%}
+      {{ section.settings.image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '750, 1100, 1500, 2000, 2400', sizes: '100vw', alt: '' }}
+    {%- else -%}
+      {{ 'lifestyle-1' | placeholder_svg_tag }}
+    {%- endif -%}
+  </div>
+  <div class="hero__overlay"></div>
+  <div class="container">
+    <div class="hero__content">
+      {%- if section.settings.eyebrow != blank -%}<span class="eyebrow" style="color:var(--ice)">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
+      <h1 id="hero-h-{{ section.id }}">{{ section.settings.heading | escape }}</h1>
+      <p>{{ section.settings.text | escape }}</p>
+      <div class="hero__ctas">
+        {%- if section.settings.button_1_label != blank -%}<a class="btn btn-primary" href="{{ section.settings.button_1_link }}">{{ section.settings.button_1_label | escape }}</a>{%- endif -%}
+        {%- if section.settings.button_2_label != blank -%}<a class="btn btn-light" href="{{ section.settings.button_2_link }}">{{ section.settings.button_2_label | escape }}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image", "info": "Cold morning light. At least 2000×1125." },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Car gear for cold mornings and long roads" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Ready before you turn the key." },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Practical gear for frozen windshields, flat tires and crumbs in the cupholder. Gear we test before we sell." },
+    { "type": "text", "id": "button_1_label", "label": "Primary button", "default": "Shop winter gear" },
+    { "type": "url", "id": "button_1_link", "label": "Primary button link" },
+    { "type": "text", "id": "button_2_label", "label": "Secondary button", "default": "See the kits" },
+    { "type": "url", "id": "button_2_link", "label": "Secondary button link" }
+  ],
+  "presets": [{ "name": "Hero" }]
+}
+{% endschema %}

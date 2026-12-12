@@ -1,0 +1,6 @@
+<section class="page-head"><div class="container"><h1>{{ article.title | escape }}</h1><p>{{ article.published_at | date: '%B %-d, %Y' }}</p></div></section>
+<article class="prose rte">{{ article.content }}</article>
+
+{% schema %}
+{ "name": "Article", "settings": [] }
+{% endschema %}

@@ -1,0 +1,61 @@
+{%- liquid
+  assign minimal = false
+  if template.suffix == 'landing' or template.suffix == 'links'
+    assign minimal = true
+  endif
+  assign socials = 'instagram,tiktok,facebook,youtube,pinterest,x' | split: ','
+-%}
+<footer class="site-footer">
+  <div class="container">
+    {%- unless minimal -%}
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="{{ routes.root_url }}">{% render 'logo', label: 'Cold Start Supply home' %}</a>
+        <p>{{ section.settings.blurb }}</p>
+        <p>Questions? <a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a><br><span class="small">{{ settings.support_hours }}</span></p>
+        <div class="socials">
+          {%- for s in socials -%}
+            {%- assign key = 'social_' | append: s -%}
+            {%- if settings[key] != blank -%}
+              <a href="{{ settings[key] }}" target="_blank" rel="noopener" aria-label="{{ shop.name }} on {{ s | capitalize }}">{% render 'icon', name: s %}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+      <div><h3>Shop</h3><ul>{%- for link in section.settings.menu_shop.links -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}</ul></div>
+      <div><h3>Help</h3><ul>{%- for link in section.settings.menu_help.links -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}</ul></div>
+      <div>
+        <h3>Policies</h3>
+        <ul>
+          {%- for policy in shop.policies -%}
+            <li><a href="{{ policy.url }}">{{ policy.title | escape }}</a></li>
+          {%- endfor -%}
+          {%- for link in section.settings.menu_company.links -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}
+        </ul>
+      </div>
+    </div>
+    {%- else -%}
+      <p style="margin:0">
+        {%- for policy in shop.policies -%}<a href="{{ policy.url }}">{{ policy.title | escape }}</a> · {% endfor -%}
+        <a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a>
+      </p>
+    {%- endunless -%}
+    <div class="footer-bottom">
+      <span>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. {{ settings.legal_name }}</span>
+      <span>Prices in USD. Sales tax is calculated at checkout based on your shipping address.</span>
+      {%- comment -%} Shopify adds "Your privacy choices" / cookie preferences automatically when the built-in banner is on. {%- endcomment -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    { "type": "textarea", "id": "blurb", "label": "Brand blurb", "default": "Ready before you turn the key. Practical car gear for winter mornings, roadside surprises and a clean cab. Gear we test before we sell." },
+    { "type": "link_list", "id": "menu_shop", "label": "Shop menu" },
+    { "type": "link_list", "id": "menu_help", "label": "Help menu", "info": "FAQ, Track your order, Contact, About" },
+    { "type": "link_list", "id": "menu_company", "label": "Extra links under Policies", "info": "Optional" }
+  ]
+}
+{% endschema %}

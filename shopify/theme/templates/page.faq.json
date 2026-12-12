@@ -1,0 +1,115 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-faq",
+      "settings": {},
+      "blocks": {
+        "b0": {
+          "type": "heading",
+          "settings": {
+            "title": "Orders and shipping"
+          }
+        },
+        "b1": {
+          "type": "qa",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "<p>Orders leave our warehouse in [X\u2013Y business days]. US delivery takes [X\u2013Y business days] after that. You get a tracking link by email.</p>"
+          }
+        },
+        "b2": {
+          "type": "qa",
+          "settings": {
+            "question": "How much is shipping?",
+            "answer": "<p>Free on US orders over $50. Below that, it's a flat $5.99.</p>"
+          }
+        },
+        "b3": {
+          "type": "qa",
+          "settings": {
+            "question": "Do you ship outside the US?",
+            "answer": "<p>Not right now. US addresses only.</p>"
+          }
+        },
+        "b4": {
+          "type": "qa",
+          "settings": {
+            "question": "Why did my order arrive in more than one box?",
+            "answer": "<p>Some items ship from different warehouses. You get tracking for each package.</p>"
+          }
+        },
+        "b5": {
+          "type": "heading",
+          "settings": {
+            "title": "Returns"
+          }
+        },
+        "b6": {
+          "type": "qa",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "<p>30 days from delivery. Customer pays return shipping, unless the item arrived damaged, defective or wrong. Then we pay.</p>"
+          }
+        },
+        "b7": {
+          "type": "heading",
+          "settings": {
+            "title": "Products"
+          }
+        },
+        "b8": {
+          "type": "qa",
+          "settings": {
+            "question": "What does \"tested before we sell\" mean?",
+            "answer": "<p>We get a sample of every product and use it on real cars before we list it. Each product page has a \"How we tested it\" section.</p>"
+          }
+        },
+        "b9": {
+          "type": "qa",
+          "settings": {
+            "question": "Why don't you show star ratings?",
+            "answer": "<p>We're new, and we won't fake them. Reviews will appear once real customers leave them.</p>"
+          }
+        },
+        "b10": {
+          "type": "qa",
+          "settings": {
+            "question": "Will the window breaker work on my windshield?",
+            "answer": "<p>No. Windshields are laminated glass and are built not to shatter. Window breakers work on tempered side and rear windows. Some newer cars use laminated side windows too; check your owner's manual.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "title": "Payments and tax"
+          }
+        },
+        "b12": {
+          "type": "qa",
+          "settings": {
+            "question": "Do you charge sales tax?",
+            "answer": "<p>Yes, where required. Sales tax is calculated at checkout based on your shipping address.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "current": {
+    "contact_email": "support@coldstartsupply.com",
+    "free_shipping_threshold": 50,
+    "flat_shipping_rate": "5.99",
+    "return_window_days": 30,
+    "cart_addons": ["de-icer-spray", "window-breaker-seatbelt-cutter", "faraday-key-fob-pouch"]
+  },
+  "presets": {
+    "Default": {
+      "free_shipping_threshold": 50,
+      "flat_shipping_rate": "5.99",
+      "return_window_days": 30
+    }
+  }
+}

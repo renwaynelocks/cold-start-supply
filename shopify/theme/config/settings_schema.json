@@ -1,0 +1,64 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Cold Start",
+    "theme_version": "1.0.0",
+    "theme_author": "Cold Start Supply",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com"
+  },
+  {
+    "name": "Brand and contact",
+    "settings": [
+      { "type": "image_picker", "id": "favicon", "label": "Favicon", "info": "32×32 PNG" },
+      { "type": "text", "id": "contact_email", "label": "Contact email", "default": "support@coldstartsupply.com" },
+      { "type": "text", "id": "support_hours", "label": "Support hours", "default": "[Mon–Fri, 9am–5pm ET]" },
+      { "type": "text", "id": "response_time", "label": "Reply time", "default": "[1 business day]" },
+      { "type": "text", "id": "legal_name", "label": "Legal business name", "default": "[Legal business name, e.g. Cold Start Supply LLC]" }
+    ]
+  },
+  {
+    "name": "Shipping and returns",
+    "settings": [
+      { "type": "paragraph", "content": "These are shown on product pages, the cart and policy summaries. Keep them in sync with Settings → Shipping and delivery." },
+      { "type": "text", "id": "processing_time", "label": "Processing time", "default": "[X–Y business days]" },
+      { "type": "text", "id": "shipping_window", "label": "Delivery window", "default": "[X–Y business days]" },
+      { "type": "number", "id": "free_shipping_threshold", "label": "Free shipping threshold (USD)", "default": 50 },
+      { "type": "text", "id": "flat_shipping_rate", "label": "Flat shipping rate under threshold (USD, e.g. 5.99)", "default": "5.99" },
+      { "type": "number", "id": "return_window_days", "label": "Return window (days)", "default": 30 },
+      { "type": "textarea", "id": "return_shipping_text", "label": "Who pays return shipping", "default": "Customer pays return shipping, unless the item arrived damaged, defective or wrong. Then we pay." }
+    ]
+  },
+  {
+    "name": "Product pages",
+    "settings": [
+      { "type": "textarea", "id": "battery_safety_text", "label": "Battery safety note", "info": "Shown on products with the custom.battery_safety metafield set to true.", "default": "Lithium-ion battery. Charge it with the supplied cable, on a hard surface, where you can keep an eye on it. Do not charge it in extreme heat or freezing cold, and do not leave it in a hot car all summer. Stop using it if it swells, leaks, smells or gets unusually hot. Read the manual before first use and recycle the battery properly at end of life." }
+    ]
+  },
+  {
+    "name": "Cart",
+    "settings": [
+      { "type": "product_list", "id": "cart_addons", "label": "Cart add-on offers", "limit": 3, "info": "De-icer, window breaker, Faraday pouch. Up to 2 show, skipping items already in the cart." }
+    ]
+  },
+  {
+    "name": "Social",
+    "settings": [
+      { "type": "url", "id": "social_instagram", "label": "Instagram" },
+      { "type": "url", "id": "social_tiktok", "label": "TikTok" },
+      { "type": "url", "id": "social_facebook", "label": "Facebook" },
+      { "type": "url", "id": "social_youtube", "label": "YouTube" },
+      { "type": "url", "id": "social_pinterest", "label": "Pinterest" },
+      { "type": "url", "id": "social_x", "label": "X" }
+    ]
+  },
+  {
+    "name": "Tracking",
+    "settings": [
+      { "type": "paragraph", "content": "Pixels are not set here. Use the official Meta, TikTok and Google apps, or the custom pixel in Settings → Customer events (see shopify/custom-pixel.js). Using both double-counts." },
+      { "type": "text", "id": "meta_domain_verification", "label": "Meta domain verification code" },
+      { "type": "text", "id": "google_site_verification", "label": "Google Search Console verification code" },
+      { "type": "text", "id": "pinterest_verification", "label": "Pinterest domain verification code" }
+    ]
+  }
+]

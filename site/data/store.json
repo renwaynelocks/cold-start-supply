@@ -1,0 +1,998 @@
+{
+  "settings": {
+    "previewMode": true,
+    "storeName": "Cold Start Supply",
+    "legalName": "[Legal business name, e.g. Cold Start Supply LLC]",
+    "businessAddress": "[Business mailing address]",
+    "tagline": "Ready before you turn the key.",
+    "siteUrl": "https://www.coldstartsupply.com",
+    "currency": "USD",
+    "contactEmail": "support@coldstartsupply.com",
+    "supportHours": "[Mon–Fri, 9am–5pm ET]",
+    "responseTime": "[1 business day]",
+    "shipsFrom": "[warehouse location]",
+    "processingTime": "[X–Y business days]",
+    "shippingWindow": "[X–Y business days]",
+    "freeShippingThreshold": 50,
+    "flatShippingRate": 5.99,
+    "returnWindowDays": 30,
+    "returnShippingPaidBy": "Customer pays return shipping, unless the item arrived damaged, defective or wrong. Then we pay.",
+    "seasonBanner": {
+      "enabled": true,
+      "text": "Winter gear is in. Get set before the first hard frost.",
+      "linkText": "Shop Winter Essentials",
+      "link": "collection.html?c=winter-essentials"
+    },
+    "homeFeatured": [
+      "electric-ice-scraper",
+      "magnetic-snow-cover",
+      "jump-starter-air-compressor",
+      "cordless-tire-inflator",
+      "cordless-car-vacuum",
+      "window-breaker-seatbelt-cutter",
+      "cleaning-gel-kit",
+      "faraday-key-fob-pouch"
+    ],
+    "cartAddons": ["de-icer-spray", "window-breaker-seatbelt-cutter", "faraday-key-fob-pouch"],
+    "postPurchaseOffer": { "primary": "cleaning-gel-kit", "fallback": "winter-survival-kit" },
+    "linkInBio": [
+      "winter-survival-kit",
+      "roadside-ready-kit",
+      "clean-cab-kit",
+      "electric-ice-scraper",
+      "jump-starter-air-compressor",
+      "magnetic-snow-cover",
+      "cordless-car-vacuum"
+    ],
+    "productFaq": [
+      ["When will my order ship?", "Orders leave our warehouse in [X–Y business days]. Delivery in the US takes [X–Y business days] after that. You get a tracking link by email when it ships."],
+      ["Can I return it?", "Yes. You have 30 days from delivery. Customer pays return shipping, unless the item arrived damaged, defective or wrong. Then we pay. Details are on our Returns Policy page."]
+    ],
+    "batterySafety": "Lithium-ion battery. Charge it with the supplied cable, on a hard surface, where you can keep an eye on it. Do not charge it in extreme heat or freezing cold, and do not leave it in a hot car all summer. Stop using it if it swells, leaks, smells or gets unusually hot. Read the manual before first use and recycle the battery properly at end of life. [VERIFY WITH SAMPLE: operating and charging temperature range]",
+    "social": {
+      "instagram": "https://www.instagram.com/[yourhandle]",
+      "tiktok": "https://www.tiktok.com/@[yourhandle]",
+      "facebook": "https://www.facebook.com/[yourpage]",
+      "youtube": "https://www.youtube.com/@[yourhandle]",
+      "pinterest": "https://www.pinterest.com/[yourhandle]",
+      "x": "https://x.com/[yourhandle]"
+    },
+    "tracking": {
+      "metaPixelId": "",
+      "metaCapiEndpoint": "",
+      "tiktokPixelId": "",
+      "ga4MeasurementId": "",
+      "debug": true
+    },
+    "forms": {
+      "newsletterEndpoint": "",
+      "contactEndpoint": ""
+    }
+  },
+
+  "collections": [
+    {
+      "slug": "winter-essentials",
+      "name": "Winter Essentials",
+      "short": "Frost, snow and ice. Handled before your coffee cools.",
+      "description": "Scrapers, covers and sprays for cold mornings. Less standing in the driveway, more driving.",
+      "image": "assets/img/collections/winter-essentials.svg"
+    },
+    {
+      "slug": "roadside-ready",
+      "name": "Roadside Ready",
+      "short": "Flat tire, dead battery, dark shoulder. Covered.",
+      "description": "The gear you want in the trunk the one night you need it. Inflators, jump starters, lights and the tools nobody thinks about until they do.",
+      "image": "assets/img/collections/roadside-ready.svg"
+    },
+    {
+      "slug": "clean-cab",
+      "name": "Clean Cab",
+      "short": "Crumbs, wrappers and the void between the seats.",
+      "description": "Vacuums, gels and organizers that keep the inside of your car from turning into a second junk drawer.",
+      "image": "assets/img/collections/clean-cab.svg"
+    },
+    {
+      "slug": "protect-secure",
+      "name": "Protect and Secure",
+      "short": "Small upgrades that keep things where they belong.",
+      "description": "Simple add-ons for your doors and your keys. Nothing complicated. That's the point.",
+      "image": "assets/img/collections/protect-secure.svg"
+    },
+    {
+      "slug": "bundles",
+      "name": "Bundles",
+      "short": "Three things that work together. Priced below the sum of their parts.",
+      "description": "Kits we put together so you don't have to. Each one costs less than buying the pieces separately.",
+      "image": "assets/img/collections/bundles.svg"
+    }
+  ],
+
+  "products": [
+    {
+      "slug": "electric-ice-scraper",
+      "name": "Electric Ice Scraper, Cordless",
+      "collection": "winter-essentials",
+      "type": "product",
+      "sku": "CSS-WE-01",
+      "price": 44.99,
+      "battery": true,
+      "tags": ["rechargeable", "cordless"],
+      "short": "A spinning head does the scraping. You hold it and stand there. Charges up and waits in the door pocket for the first hard frost.",
+      "benefits": [
+        "Rotating scraper head means less elbow grease on thick frost",
+        "Cordless and rechargeable, so no cable across the driveway",
+        "Small enough for a door pocket or glovebox"
+      ],
+      "options": null,
+      "specs": [
+        ["Battery capacity", "[VERIFY WITH SAMPLE]"],
+        ["Charging port and cable", "[VERIFY WITH SAMPLE]"],
+        ["Run time per charge", "[VERIFY WITH SAMPLE]"],
+        ["Full charge time", "[VERIFY WITH SAMPLE]"],
+        ["Scraper head material", "[VERIFY WITH SAMPLE]"],
+        ["Weight", "[VERIFY WITH SAMPLE]"],
+        ["Dimensions", "[VERIFY WITH SAMPLE]"],
+        ["In the box", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Overnight frost: cleared a full windshield at [__°F]. Time: [ADD TEST RESULT].",
+        "Battery: scraped until it quit. Windshields per charge: [ADD TEST RESULT].",
+        "Glass check: inspected the windshield for marks after use. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will it scratch my windshield?", "It is made for automotive glass. Clear off grit and sand first, like with any scraper. Do not use it on tint film or headlight lenses. [VERIFY WITH SAMPLE]"],
+        ["Does it work on thick ice?", "It is built for frost and thin ice. For a thick glaze, run the defroster or use de-icer spray first. [VERIFY WITH SAMPLE]"],
+        ["Can I leave it in the car?", "You can store it in the car, but charge it indoors at room temperature. Batteries hold less charge when very cold. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/electric-ice-scraper-1.svg", "alt": "Electric Ice Scraper, Cordless, product photo placeholder" },
+        { "src": "assets/img/products/electric-ice-scraper-2.svg", "alt": "Electric Ice Scraper clearing frost from a windshield, placeholder" },
+        { "src": "assets/img/products/electric-ice-scraper-3.svg", "alt": "Electric Ice Scraper charging port and scraper head detail, placeholder" }
+      ],
+      "addons": ["de-icer-spray", "magnetic-snow-cover", "winter-survival-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "magnetic-snow-cover",
+      "name": "Magnetic Windshield Snow Cover",
+      "collection": "winter-essentials",
+      "type": "product",
+      "sku": "CSS-WE-02",
+      "price": 24.99,
+      "battery": false,
+      "tags": [],
+      "short": "Put it on at night. Peel it off in the morning. The snow and frost leave with it, and your scraper stays in the trunk.",
+      "benefits": [
+        "Skip scraping on snowy, frosty mornings",
+        "Magnetic edges help hold it in place [VERIFY WITH SAMPLE]",
+        "Folds down into a storage pouch [VERIFY WITH SAMPLE]"
+      ],
+      "options": { "name": "Size", "values": ["Standard (most sedans)", "Large (SUVs and trucks)"] },
+      "specs": [
+        ["Dimensions, Standard", "[VERIFY WITH SAMPLE]"],
+        ["Dimensions, Large", "[VERIFY WITH SAMPLE]"],
+        ["Material", "[VERIFY WITH SAMPLE]"],
+        ["How it attaches", "[VERIFY WITH SAMPLE]"],
+        ["Storage pouch included", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Overnight snow: left it on through [__ in] of snow. Morning clear-off time: [ADD TEST RESULT].",
+        "Wind: checked whether it stayed put at [__ mph] gusts. Result: [ADD TEST RESULT].",
+        "Paint check: looked for marks under the magnets after a week. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will the magnets scratch my paint?", "Grit under any magnet can scratch paint. Wipe the edges of the hood and roof before you put it on. [VERIFY WITH SAMPLE: magnet coating]"],
+        ["Which size do I need?", "Standard fits most sedans and small cars. Large is for SUVs, trucks and minivans. Measure your windshield and compare it to the sizes in the specs. [VERIFY WITH SAMPLE]"],
+        ["Can someone steal it?", "Close the door flaps inside the car if your cover has them. That makes it hard to pull off. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/magnetic-snow-cover-1.svg", "alt": "Magnetic Windshield Snow Cover, product photo placeholder" },
+        { "src": "assets/img/products/magnetic-snow-cover-2.svg", "alt": "Snow cover fitted on a car windshield, placeholder" },
+        { "src": "assets/img/products/magnetic-snow-cover-3.svg", "alt": "Snow cover magnet edge detail, placeholder" }
+      ],
+      "addons": ["de-icer-spray", "electric-ice-scraper", "winter-survival-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "snow-brush-ice-scraper",
+      "name": "Extendable Snow Brush and Ice Scraper",
+      "collection": "winter-essentials",
+      "type": "product",
+      "sku": "CSS-WE-03",
+      "price": 29.99,
+      "battery": false,
+      "tags": [],
+      "short": "Extends far enough to reach the middle of the roof. Brush on one end, scraper on the other. Your neighbors will notice.",
+      "benefits": [
+        "Telescoping handle reaches across SUV and truck roofs",
+        "Brush clears the snow, built-in scraper handles the ice",
+        "Collapses short enough for the trunk"
+      ],
+      "options": null,
+      "specs": [
+        ["Length, collapsed", "[VERIFY WITH SAMPLE]"],
+        ["Length, extended", "[VERIFY WITH SAMPLE]"],
+        ["Brush head width", "[VERIFY WITH SAMPLE]"],
+        ["Bristle material", "[VERIFY WITH SAMPLE]"],
+        ["Handle material", "[VERIFY WITH SAMPLE]"],
+        ["Pivoting head", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Roof reach: cleared the roof of a [vehicle model] from one side. Result: [ADD TEST RESULT].",
+        "Lock check: extended and leaned on the handle to see if the lock slips. Result: [ADD TEST RESULT].",
+        "Cold handling: used bare-handed at [__°F]. Notes: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will the brush scratch my paint?", "Brush loose snow, do not scrub. Keep the scraper end on glass only. [VERIFY WITH SAMPLE]"],
+        ["Does it fit in a sedan trunk?", "Collapsed length is [VERIFY WITH SAMPLE]. Check it against your trunk or back seat floor."]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/snow-brush-ice-scraper-1.svg", "alt": "Extendable Snow Brush and Ice Scraper, product photo placeholder" },
+        { "src": "assets/img/products/snow-brush-ice-scraper-2.svg", "alt": "Snow brush extended to clear a car roof, placeholder" },
+        { "src": "assets/img/products/snow-brush-ice-scraper-3.svg", "alt": "Scraper blade and handle lock detail, placeholder" }
+      ],
+      "addons": ["de-icer-spray", "magnetic-snow-cover"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "de-icer-spray",
+      "name": "Windshield De-Icer Spray",
+      "collection": "winter-essentials",
+      "type": "product",
+      "sku": "CSS-WE-04",
+      "price": 9.99,
+      "battery": false,
+      "tags": ["under-10"],
+      "short": "Spray, wait a moment, wipe. For the mornings you forgot the cover. Small enough to live in the door pocket.",
+      "benefits": [
+        "Loosens ice so scraping takes less effort",
+        "Use on windshields, windows and mirrors [VERIFY WITH SAMPLE]",
+        "Fits in a door pocket"
+      ],
+      "options": null,
+      "specs": [
+        ["Size", "[VERIFY WITH SAMPLE]"],
+        ["Spray type (aerosol or trigger)", "[VERIFY WITH SAMPLE]"],
+        ["Ingredients and safety data sheet", "[VERIFY WITH SAMPLE]"],
+        ["Safe on rubber seals and paint", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Glazed windshield at [__°F]: time from spray to wipe-clear: [ADD TEST RESULT].",
+        "Coverage: windshields per bottle: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Is it safe on my car's paint and seals?", "Follow the label. Wipe overspray off paint and trim. [VERIFY WITH SAMPLE]"],
+        ["Can I keep it in the car?", "Check the label for storage temperatures. Keep away from heat sources and open flame. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/de-icer-spray-1.svg", "alt": "Windshield De-Icer Spray bottle, product photo placeholder" },
+        { "src": "assets/img/products/de-icer-spray-2.svg", "alt": "De-icer being sprayed on an iced windshield, placeholder" },
+        { "src": "assets/img/products/de-icer-spray-3.svg", "alt": "De-icer label detail, placeholder" }
+      ],
+      "addons": ["electric-ice-scraper", "magnetic-snow-cover"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "sun-frost-shade",
+      "name": "Foldable Sun and Frost Shade",
+      "collection": "winter-essentials",
+      "type": "product",
+      "sku": "CSS-WE-05",
+      "price": 16.99,
+      "battery": false,
+      "tags": [],
+      "short": "Frost guard in winter, sun shade in summer. Folds into a disc you will lose under the seat, then find again in July.",
+      "benefits": [
+        "One shade for both seasons [VERIFY WITH SAMPLE]",
+        "Folds down small for storage",
+        "Helps keep the dash and steering wheel from baking in summer"
+      ],
+      "options": { "name": "Size", "values": ["Standard", "Large"] },
+      "specs": [
+        ["Unfolded size, Standard", "[VERIFY WITH SAMPLE]"],
+        ["Unfolded size, Large", "[VERIFY WITH SAMPLE]"],
+        ["Folded size", "[VERIFY WITH SAMPLE]"],
+        ["Material", "[VERIFY WITH SAMPLE]"],
+        ["Interior or exterior use", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Summer: dash surface temperature with and without the shade: [ADD TEST RESULT].",
+        "Winter: frost on the glass overnight with and without the shade: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Which size do I need?", "Measure your windshield and compare it to the sizes in the specs. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/sun-frost-shade-1.svg", "alt": "Foldable Sun and Frost Shade, product photo placeholder" },
+        { "src": "assets/img/products/sun-frost-shade-2.svg", "alt": "Shade fitted to a windshield, placeholder" },
+        { "src": "assets/img/products/sun-frost-shade-3.svg", "alt": "Shade folded into its storage pouch, placeholder" }
+      ],
+      "addons": ["magnetic-snow-cover", "de-icer-spray"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+
+    {
+      "slug": "cordless-tire-inflator",
+      "name": "Cordless Tire Inflator",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-01",
+      "price": 39.99,
+      "battery": true,
+      "tags": ["rechargeable", "cordless"],
+      "short": "Set the pressure, press start, walk around the car. No gas station air machine, no quarters, no cord to the dash.",
+      "benefits": [
+        "Set a target pressure and it shuts off when it gets there [VERIFY WITH SAMPLE]",
+        "Rechargeable, so no cord to the 12V socket",
+        "Also tops up bike tires and sports balls [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Max pressure", "[VERIFY WITH SAMPLE]"],
+        ["Battery capacity", "[VERIFY WITH SAMPLE]"],
+        ["Tires per charge", "[VERIFY WITH SAMPLE]"],
+        ["Charging port and cable", "[VERIFY WITH SAMPLE]"],
+        ["Units (PSI, BAR, kPa)", "[VERIFY WITH SAMPLE]"],
+        ["Built-in light", "[VERIFY WITH SAMPLE]"],
+        ["Nozzle adapters included", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Top-up: took a car tire from [__] to [__] PSI. Time: [ADD TEST RESULT].",
+        "Accuracy: compared its reading to a separate gauge. Difference: [ADD TEST RESULT].",
+        "Battery: full top-ups per charge: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can it fill a completely flat tire?", "It is built for top-ups and slow leaks. A fully flat tire takes longer and may need a recharge mid-way. [VERIFY WITH SAMPLE]"],
+        ["Does it work on truck tires?", "Check the max pressure in the specs against your tire's sidewall rating. [VERIFY WITH SAMPLE]"],
+        ["Does it get hot?", "Compressors warm up. Let it rest between tires as the manual describes. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/cordless-tire-inflator-1.svg", "alt": "Cordless Tire Inflator, product photo placeholder" },
+        { "src": "assets/img/products/cordless-tire-inflator-2.svg", "alt": "Tire inflator attached to a car tire valve, placeholder" },
+        { "src": "assets/img/products/cordless-tire-inflator-3.svg", "alt": "Tire inflator display and buttons detail, placeholder" }
+      ],
+      "addons": ["digital-tire-pressure-gauge", "led-road-flares", "roadside-ready-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "jump-starter-air-compressor",
+      "name": "Jump Starter with Air Compressor",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-02",
+      "price": 74.99,
+      "battery": true,
+      "tags": ["rechargeable", "cordless"],
+      "short": "Starts the car. Fills the tire. Charges your phone while you wait for your dignity to come back. No second car required.",
+      "benefits": [
+        "Jump-start without flagging down a stranger [VERIFY WITH SAMPLE: engine size]",
+        "Built-in air compressor for low tires",
+        "USB output to charge your phone [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Peak current", "[VERIFY WITH SAMPLE]"],
+        ["Engine compatibility (gas and diesel, liters)", "[VERIFY WITH SAMPLE]"],
+        ["Battery capacity", "[VERIFY WITH SAMPLE]"],
+        ["Compressor max pressure", "[VERIFY WITH SAMPLE]"],
+        ["Clamp safety protections", "[VERIFY WITH SAMPLE]"],
+        ["USB outputs", "[VERIFY WITH SAMPLE]"],
+        ["Operating temperature range", "[VERIFY WITH SAMPLE]"],
+        ["Weight", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Dead battery: started a [vehicle and engine size] with a drained battery at [__°F]. Result: [ADD TEST RESULT].",
+        "Compressor: took a tire from [__] to [__] PSI. Time: [ADD TEST RESULT].",
+        "Shelf charge: charge level after [__] weeks in the trunk: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will it start my truck?", "Check engine compatibility in the specs. Larger and diesel engines need more power. [VERIFY WITH SAMPLE]"],
+        ["How often should I recharge it?", "Top it up every few months and after every use. [VERIFY WITH SAMPLE: recommended interval]"],
+        ["What if I connect the clamps the wrong way?", "Follow the manual every time: red to positive, black to ground. Check the specs for reverse-polarity protection. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/jump-starter-air-compressor-1.svg", "alt": "Jump Starter with Air Compressor, product photo placeholder" },
+        { "src": "assets/img/products/jump-starter-air-compressor-2.svg", "alt": "Jump starter clamps connected to a car battery, placeholder" },
+        { "src": "assets/img/products/jump-starter-air-compressor-3.svg", "alt": "Jump starter ports and gauge detail, placeholder" }
+      ],
+      "addons": ["magnetic-led-work-light", "led-road-flares", "window-breaker-seatbelt-cutter"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "window-breaker-seatbelt-cutter",
+      "name": "2-in-1 Window Breaker and Seatbelt Cutter",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-03",
+      "price": 14.99,
+      "battery": false,
+      "tags": ["under-20"],
+      "short": "Two tools you hope you never use. Keep it where you can reach it while buckled in. Not the glovebox you can't open upside down.",
+      "benefits": [
+        "Breaker tip for tempered side windows [VERIFY WITH SAMPLE]",
+        "Recessed blade cuts a jammed seatbelt",
+        "Small enough for a keychain or visor clip [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Breaker type (spring-loaded or hammer)", "[VERIFY WITH SAMPLE]"],
+        ["Blade", "[VERIFY WITH SAMPLE]"],
+        ["Mounting (keychain, visor or console)", "[VERIFY WITH SAMPLE]"],
+        ["Dimensions", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Seatbelt: cut a scrap seatbelt. Strokes to cut: [ADD TEST RESULT].",
+        "Glass: broke a tempered side window at a scrapyard. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will it break a windshield?", "No. Windshields are laminated glass, which is built not to shatter. Window breakers are made for tempered side and rear windows."],
+        ["Does it work on every side window?", "Some newer cars use laminated glass on the side windows too, which these tools cannot break. Check your owner's manual or look for 'laminated' on the glass label."],
+        ["Where should I keep it?", "Somewhere you can reach with your seatbelt on: keychain, visor or center console."]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/window-breaker-seatbelt-cutter-1.svg", "alt": "2-in-1 Window Breaker and Seatbelt Cutter, product photo placeholder" },
+        { "src": "assets/img/products/window-breaker-seatbelt-cutter-2.svg", "alt": "Seatbelt cutter blade in use, placeholder" },
+        { "src": "assets/img/products/window-breaker-seatbelt-cutter-3.svg", "alt": "Window breaker on a keychain, placeholder" }
+      ],
+      "addons": ["led-road-flares", "roadside-emergency-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "led-road-flares",
+      "name": "Rechargeable LED Road Flares, 3-pack",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-04",
+      "price": 34.99,
+      "battery": true,
+      "tags": ["rechargeable", "multi-pack"],
+      "short": "Three LED flares that make you visible on a dark shoulder. No fire, no smoke, no burnt fingers. Recharge and reuse.",
+      "benefits": [
+        "Rechargeable, so no disposable flares to replace",
+        "Several flash modes for different situations [VERIFY WITH SAMPLE]",
+        "Magnetic base sticks to the car body [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Pack size", "3 flares"],
+        ["Light modes", "[VERIFY WITH SAMPLE]"],
+        ["Run time per charge", "[VERIFY WITH SAMPLE]"],
+        ["Charging method", "[VERIFY WITH SAMPLE]"],
+        ["Water resistance", "[VERIFY WITH SAMPLE]"],
+        ["Magnetic base", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Visibility: checked how far away they are visible at night on a rural road: [ADD TEST RESULT].",
+        "Run time: hours on the steady-flash mode: [ADD TEST RESULT].",
+        "Durability: dropped from [__ ft] onto asphalt. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can I drive over them?", "Check the specs for crush resistance before you rely on it. [VERIFY WITH SAMPLE]"],
+        ["Do they replace reflective triangles?", "Local rules vary, especially for commercial vehicles. Check what your state requires."]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/led-road-flares-1.svg", "alt": "Rechargeable LED Road Flares 3-pack, product photo placeholder" },
+        { "src": "assets/img/products/led-road-flares-2.svg", "alt": "LED road flares placed behind a car on a roadside, placeholder" },
+        { "src": "assets/img/products/led-road-flares-3.svg", "alt": "LED road flare magnetic base and button detail, placeholder" }
+      ],
+      "addons": ["magnetic-led-work-light", "roadside-ready-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "magnetic-led-work-light",
+      "name": "Magnetic LED Work Light",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-05",
+      "price": 24.99,
+      "battery": true,
+      "tags": ["rechargeable", "cordless"],
+      "short": "Sticks to the hood, the wheel well or the fridge. Both hands free for the actual work. Your phone flashlight can retire.",
+      "benefits": [
+        "Magnetic base frees up both hands",
+        "Rechargeable, no loose batteries rattling in the glovebox",
+        "Adjustable head points light where you need it [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Brightness", "[VERIFY WITH SAMPLE]"],
+        ["Run time per charge", "[VERIFY WITH SAMPLE]"],
+        ["Charging port", "[VERIFY WITH SAMPLE]"],
+        ["Light modes", "[VERIFY WITH SAMPLE]"],
+        ["Hook or stand", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Night tire change: lit a wheel well from the fender. Notes: [ADD TEST RESULT].",
+        "Magnet hold: stayed put upside down under the hood. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will the magnet scratch paint?", "Wipe the surface first. Grit under any magnet can scratch. [VERIFY WITH SAMPLE: magnet coating]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/magnetic-led-work-light-1.svg", "alt": "Magnetic LED Work Light, product photo placeholder" },
+        { "src": "assets/img/products/magnetic-led-work-light-2.svg", "alt": "Work light stuck under an open car hood, placeholder" },
+        { "src": "assets/img/products/magnetic-led-work-light-3.svg", "alt": "Work light magnetic base detail, placeholder" }
+      ],
+      "addons": ["led-road-flares", "jump-starter-air-compressor"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "roadside-emergency-kit",
+      "name": "14-Piece Roadside Emergency Kit",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-06",
+      "price": 39.99,
+      "battery": false,
+      "tags": ["multi-pack"],
+      "short": "Fourteen things you want in the trunk and will forget until you need them. One bag. Zip it, stash it, stop thinking about it.",
+      "benefits": [
+        "One bag for the most common roadside problems",
+        "Keeps loose gear from rolling around the trunk",
+        "A sensible gift for a new driver"
+      ],
+      "options": null,
+      "specs": [
+        ["Pieces", "14"],
+        ["Full contents list", "[VERIFY WITH SAMPLE: list all 14 items]"],
+        ["Jumper cable gauge and length (if included)", "[VERIFY WITH SAMPLE]"],
+        ["Case dimensions", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Contents: unpacked and checked every item against the list: [ADD TEST RESULT].",
+        "Use: [describe the item you used and what happened]: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["What's inside?", "The full list of 14 items is in the specs. [VERIFY WITH SAMPLE]"],
+        ["Does it include batteries?", "[VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/roadside-emergency-kit-1.svg", "alt": "14-Piece Roadside Emergency Kit, product photo placeholder" },
+        { "src": "assets/img/products/roadside-emergency-kit-2.svg", "alt": "Emergency kit contents laid out, placeholder" },
+        { "src": "assets/img/products/roadside-emergency-kit-3.svg", "alt": "Emergency kit bag in a car trunk, placeholder" }
+      ],
+      "addons": ["window-breaker-seatbelt-cutter", "digital-tire-pressure-gauge"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "digital-tire-pressure-gauge",
+      "name": "Digital Tire Pressure Gauge",
+      "collection": "roadside-ready",
+      "type": "product",
+      "sku": "CSS-RR-07",
+      "price": 14.99,
+      "battery": false,
+      "tags": ["under-20"],
+      "short": "Kicking the tire is not a measurement. Press it on the valve, read the number, get on with your day.",
+      "benefits": [
+        "Clear digital readout, no squinting at a pencil gauge",
+        "Backlit display for checks in the dark [VERIFY WITH SAMPLE]",
+        "Fits in a glovebox or door pocket"
+      ],
+      "options": null,
+      "specs": [
+        ["Measuring range", "[VERIFY WITH SAMPLE]"],
+        ["Units", "[VERIFY WITH SAMPLE]"],
+        ["Battery type", "[VERIFY WITH SAMPLE]"],
+        ["Auto shut-off", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Accuracy: compared readings against a reference gauge on 4 tires: [ADD TEST RESULT].",
+        "Repeatability: same tire, 5 readings in a row: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["When should I check my tires?", "Check them cold, before driving, at least once a month and when the temperature drops sharply. Use the pressure on your driver's door jamb sticker, not the number on the tire."]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/digital-tire-pressure-gauge-1.svg", "alt": "Digital Tire Pressure Gauge, product photo placeholder" },
+        { "src": "assets/img/products/digital-tire-pressure-gauge-2.svg", "alt": "Pressure gauge checking a tire valve, placeholder" },
+        { "src": "assets/img/products/digital-tire-pressure-gauge-3.svg", "alt": "Pressure gauge display detail, placeholder" }
+      ],
+      "addons": ["cordless-tire-inflator"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+
+    {
+      "slug": "cordless-car-vacuum",
+      "name": "Cordless Handheld Car Vacuum",
+      "collection": "clean-cab",
+      "type": "product",
+      "sku": "CSS-CC-01",
+      "price": 34.99,
+      "battery": true,
+      "tags": ["rechargeable", "cordless"],
+      "short": "Crumbs under the seat, sand in the footwell, glitter from a party you didn't attend. Cordless, so you reach all of it.",
+      "benefits": [
+        "Cordless, so you reach under seats without an extension cord",
+        "Crevice tool for seat gaps and cupholders [VERIFY WITH SAMPLE]",
+        "Washable filter [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Suction power", "[VERIFY WITH SAMPLE]"],
+        ["Run time per charge", "[VERIFY WITH SAMPLE]"],
+        ["Charging port and cable", "[VERIFY WITH SAMPLE]"],
+        ["Dust cup capacity", "[VERIFY WITH SAMPLE]"],
+        ["Attachments included", "[VERIFY WITH SAMPLE]"],
+        ["Weight", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Footwell: sand and cereal test on carpet mats. Notes: [ADD TEST RESULT].",
+        "Battery: minutes of run time on a full charge: [ADD TEST RESULT].",
+        "Noise: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can it pick up liquids?", "No, unless the manual says it is wet and dry rated. [VERIFY WITH SAMPLE]"],
+        ["How do I clean the filter?", "Follow the manual. Let it dry fully before putting it back. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/cordless-car-vacuum-1.svg", "alt": "Cordless Handheld Car Vacuum, product photo placeholder" },
+        { "src": "assets/img/products/cordless-car-vacuum-2.svg", "alt": "Car vacuum cleaning between seats, placeholder" },
+        { "src": "assets/img/products/cordless-car-vacuum-3.svg", "alt": "Car vacuum attachments and filter detail, placeholder" }
+      ],
+      "addons": ["cleaning-gel-kit", "hanging-trash-can", "clean-cab-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "cleaning-gel-kit",
+      "name": "Cleaning Gel and Detailing Brush Kit",
+      "collection": "clean-cab",
+      "type": "product",
+      "sku": "CSS-CC-02",
+      "price": 17.99,
+      "battery": false,
+      "tags": ["under-20"],
+      "short": "Press the gel into vents and cupholders and it lifts out the dust. The brushes handle the buttons and seams. Oddly satisfying.",
+      "benefits": [
+        "Gets into vents, seams and cupholders that cloths miss",
+        "Reusable until the gel darkens [VERIFY WITH SAMPLE]",
+        "Soft brushes for the dash, screens and trim [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Gel amount", "[VERIFY WITH SAMPLE]"],
+        ["Brushes included", "[VERIFY WITH SAMPLE]"],
+        ["Scent", "[VERIFY WITH SAMPLE]"],
+        ["Surfaces to avoid", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Vents: cleaned all dash vents in a [vehicle model]. Time: [ADD TEST RESULT].",
+        "Residue: checked surfaces for sticky residue after use, including on a hot day: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Does it leave residue?", "Do not leave it sitting on hot surfaces or fabric. Press and lift. [VERIFY WITH SAMPLE]"],
+        ["How long does the gel last?", "Until it turns dark and stops picking up dust. Keep the lid closed between uses. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/cleaning-gel-kit-1.svg", "alt": "Cleaning Gel and Detailing Brush Kit, product photo placeholder" },
+        { "src": "assets/img/products/cleaning-gel-kit-2.svg", "alt": "Cleaning gel pressed into a dashboard vent, placeholder" },
+        { "src": "assets/img/products/cleaning-gel-kit-3.svg", "alt": "Detailing brushes laid out, placeholder" }
+      ],
+      "addons": ["cordless-car-vacuum", "hanging-trash-can"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "hanging-trash-can",
+      "name": "Hanging Car Trash Can",
+      "collection": "clean-cab",
+      "type": "product",
+      "sku": "CSS-CC-03",
+      "price": 14.99,
+      "battery": false,
+      "tags": ["under-20"],
+      "short": "A home for receipts, wrappers and that one napkin. Hangs off the seat back or console, so the floor stays a floor.",
+      "benefits": [
+        "Lid keeps trash out of sight",
+        "Leak-resistant lining [VERIFY WITH SAMPLE]",
+        "Straps to a headrest, console or glovebox [VERIFY WITH SAMPLE]"
+      ],
+      "options": null,
+      "specs": [
+        ["Capacity", "[VERIFY WITH SAMPLE]"],
+        ["Material", "[VERIFY WITH SAMPLE]"],
+        ["Mounting options", "[VERIFY WITH SAMPLE]"],
+        ["Dimensions", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Daily use: one week of commuting. Notes: [ADD TEST RESULT].",
+        "Leak check: spilled a half cup of water inside. Result: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can I use bag liners?", "[VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/hanging-trash-can-1.svg", "alt": "Hanging Car Trash Can, product photo placeholder" },
+        { "src": "assets/img/products/hanging-trash-can-2.svg", "alt": "Trash can hanging from a seat headrest, placeholder" },
+        { "src": "assets/img/products/hanging-trash-can-3.svg", "alt": "Trash can lid and strap detail, placeholder" }
+      ],
+      "addons": ["cleaning-gel-kit", "seat-gap-filler"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "seat-gap-filler",
+      "name": "Car Seat Gap Filler, 2-pack",
+      "collection": "clean-cab",
+      "type": "product",
+      "sku": "CSS-CC-04",
+      "price": 16.99,
+      "battery": false,
+      "tags": ["multi-pack", "under-20"],
+      "short": "Closes the void between the seat and the console. Phones, fries and keys stay where you can reach them.",
+      "benefits": [
+        "Catches phones, keys and coins before they drop",
+        "Slot for the seatbelt buckle [VERIFY WITH SAMPLE]",
+        "Wipes clean"
+      ],
+      "options": { "name": "Color", "values": ["Black", "Beige"] },
+      "specs": [
+        ["Pack size", "2"],
+        ["Material", "[VERIFY WITH SAMPLE]"],
+        ["Length", "[VERIFY WITH SAMPLE]"],
+        ["Fits gap widths", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Fit: installed in a [vehicle model] and a [vehicle model]. Notes: [ADD TEST RESULT].",
+        "Drop test: dropped a phone next to the seat 10 times. Caught: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will it fit my car?", "It fits many vehicles. Check the gap widths in the specs. It may not fit seats with side airbags in the seat edge; check your manual and do not block airbag deployment. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/seat-gap-filler-1.svg", "alt": "Car Seat Gap Filler 2-pack, product photo placeholder" },
+        { "src": "assets/img/products/seat-gap-filler-2.svg", "alt": "Gap filler installed between a car seat and console, placeholder" },
+        { "src": "assets/img/products/seat-gap-filler-3.svg", "alt": "Gap filler seatbelt slot detail, placeholder" }
+      ],
+      "addons": ["hanging-trash-can", "cleaning-gel-kit"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "memory-foam-seat-cushion",
+      "name": "Memory Foam Seat Cushion",
+      "collection": "clean-cab",
+      "type": "product",
+      "sku": "CSS-CC-05",
+      "price": 34.99,
+      "battery": false,
+      "tags": [],
+      "short": "For long commutes and road trips. A softer seat than the factory foam has become. No promises about traffic.",
+      "benefits": [
+        "Memory foam adds cushion on long drives",
+        "Non-slip bottom keeps it from sliding [VERIFY WITH SAMPLE]",
+        "Removable, washable cover [VERIFY WITH SAMPLE]"
+      ],
+      "options": { "name": "Color", "values": ["Black", "Gray"] },
+      "specs": [
+        ["Dimensions", "[VERIFY WITH SAMPLE]"],
+        ["Thickness", "[VERIFY WITH SAMPLE]"],
+        ["Foam type", "[VERIFY WITH SAMPLE]"],
+        ["Cover material and care", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Road trip: [__] hours of driving on it. Notes: [ADD TEST RESULT].",
+        "Cold morning: how stiff it gets at [__°F]: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will it change my driving position?", "It raises you slightly. Readjust your seat and mirrors before driving. [VERIFY WITH SAMPLE: thickness]"],
+        ["Does it work on heated seats?", "It will block some of the heat. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/memory-foam-seat-cushion-1.svg", "alt": "Memory Foam Seat Cushion, product photo placeholder" },
+        { "src": "assets/img/products/memory-foam-seat-cushion-2.svg", "alt": "Seat cushion on a car driver's seat, placeholder" },
+        { "src": "assets/img/products/memory-foam-seat-cushion-3.svg", "alt": "Seat cushion non-slip bottom detail, placeholder" }
+      ],
+      "addons": ["seat-gap-filler", "hanging-trash-can"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+
+    {
+      "slug": "door-lock-striker-covers",
+      "name": "Door Lock Striker Covers, 4-pack",
+      "collection": "protect-secure",
+      "type": "product",
+      "sku": "CSS-PS-01",
+      "price": 24.99,
+      "battery": false,
+      "tags": ["multi-pack"],
+      "short": "Covers the bare metal latch striker on each door. Cleaner look every time you open the door. Takes a minute to fit.",
+      "benefits": [
+        "Hides the exposed striker on each door",
+        "Fits in seconds, no tools needed [VERIFY WITH SAMPLE]",
+        "Four in a pack, one per door"
+      ],
+      "options": null,
+      "specs": [
+        ["Pack size", "4"],
+        ["Material", "[VERIFY WITH SAMPLE]"],
+        ["Vehicle compatibility", "[VERIFY WITH SAMPLE]"],
+        ["Installation", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Fit: installed on a [vehicle model]. Door closes normally: [ADD TEST RESULT].",
+        "Durability: [__] weeks of daily use. Notes: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Will they fit my car?", "Check vehicle compatibility in the specs before you order. Make sure every door still latches fully after fitting. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/door-lock-striker-covers-1.svg", "alt": "Door Lock Striker Covers 4-pack, product photo placeholder" },
+        { "src": "assets/img/products/door-lock-striker-covers-2.svg", "alt": "Striker cover fitted on a car door latch, placeholder" },
+        { "src": "assets/img/products/door-lock-striker-covers-3.svg", "alt": "Striker cover close-up, placeholder" }
+      ],
+      "addons": ["faraday-key-fob-pouch"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+    {
+      "slug": "faraday-key-fob-pouch",
+      "name": "Faraday Key Fob Pouch, 2-pack",
+      "collection": "protect-secure",
+      "type": "product",
+      "sku": "CSS-PS-02",
+      "price": 14.99,
+      "battery": false,
+      "tags": ["multi-pack", "under-20"],
+      "short": "Keyless entry is convenient for you. It can be for a thief with a relay device too. Drop the fob in the pouch at night.",
+      "benefits": [
+        "Blocks the fob signal when closed [VERIFY WITH SAMPLE: test it]",
+        "Two pouches: one per fob, or one for your phone [VERIFY WITH SAMPLE: size]",
+        "Slim enough for a pocket or bag"
+      ],
+      "options": null,
+      "specs": [
+        ["Pack size", "2"],
+        ["Interior dimensions", "[VERIFY WITH SAMPLE]"],
+        ["Closure type", "[VERIFY WITH SAMPLE]"],
+        ["Material", "[VERIFY WITH SAMPLE]"]
+      ],
+      "tested": [
+        "Door test: fob sealed in the pouch, standing next to the car. Car unlocked: [ADD TEST RESULT].",
+        "Phone test: phone sealed inside, called it. Rang: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["How do I know it's working?", "Seal your fob inside, walk up to your car and try the door handle. If the car stays locked, it's working. Do this every few months; pouches wear out."],
+        ["Does it fit my fob?", "Check the interior dimensions in the specs against your fob. [VERIFY WITH SAMPLE]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/faraday-key-fob-pouch-1.svg", "alt": "Faraday Key Fob Pouch 2-pack, product photo placeholder" },
+        { "src": "assets/img/products/faraday-key-fob-pouch-2.svg", "alt": "Car key fob going into a Faraday pouch, placeholder" },
+        { "src": "assets/img/products/faraday-key-fob-pouch-3.svg", "alt": "Faraday pouch closure detail, placeholder" }
+      ],
+      "addons": ["door-lock-striker-covers", "window-breaker-seatbelt-cutter"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
+    },
+
+    {
+      "slug": "winter-survival-kit",
+      "name": "Winter Survival Kit",
+      "collection": "bundles",
+      "type": "bundle",
+      "sku": "CSS-BN-01",
+      "price": 69.99,
+      "battery": true,
+      "tags": ["rechargeable"],
+      "components": ["electric-ice-scraper", "magnetic-snow-cover", "de-icer-spray"],
+      "short": "Cover on at night, scraper and spray for the mornings you forgot. Everything for frozen glass in one order.",
+      "benefits": [
+        "Covers prevention, scraping and stubborn ice",
+        "Costs less than buying all three separately",
+        "One box to stash before the first frost"
+      ],
+      "options": { "name": "Snow cover size", "values": ["Standard (most sedans)", "Large (SUVs and trucks)"] },
+      "specs": [
+        ["Includes", "Electric Ice Scraper, Cordless; Magnetic Windshield Snow Cover; Windshield De-Icer Spray"],
+        ["Ships as", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "tested": [
+        "Each item in this kit is tested on its own. See the product pages for results.",
+        "Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can I swap an item?", "Not in this kit. Buy items separately to mix and match."],
+        ["Do the items ship together?", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/winter-survival-kit-1.svg", "alt": "Winter Survival Kit with ice scraper, snow cover and de-icer, placeholder" },
+        { "src": "assets/img/products/winter-survival-kit-2.svg", "alt": "Winter kit items in use on a frosty car, placeholder" },
+        { "src": "assets/img/products/winter-survival-kit-3.svg", "alt": "Winter kit items laid out, placeholder" }
+      ],
+      "addons": ["snow-brush-ice-scraper", "sun-frost-shade"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }
+    },
+    {
+      "slug": "roadside-ready-kit",
+      "name": "Roadside Ready Kit",
+      "collection": "bundles",
+      "type": "bundle",
+      "sku": "CSS-BN-02",
+      "price": 74.99,
+      "battery": true,
+      "tags": ["rechargeable"],
+      "components": ["cordless-tire-inflator", "window-breaker-seatbelt-cutter", "led-road-flares"],
+      "short": "Air for the tire, light for the shoulder, a way out if it comes to that. The trunk kit you set up once.",
+      "benefits": [
+        "Handles low tires, visibility and emergency exit",
+        "Costs less than buying all three separately",
+        "Set it up once and forget it's there"
+      ],
+      "options": null,
+      "specs": [
+        ["Includes", "Cordless Tire Inflator; 2-in-1 Window Breaker and Seatbelt Cutter; Rechargeable LED Road Flares, 3-pack"],
+        ["Ships as", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "tested": [
+        "Each item in this kit is tested on its own. See the product pages for results.",
+        "Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can I swap an item?", "Not in this kit. Buy items separately to mix and match."],
+        ["Do the items ship together?", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/roadside-ready-kit-1.svg", "alt": "Roadside Ready Kit with tire inflator, window breaker and road flares, placeholder" },
+        { "src": "assets/img/products/roadside-ready-kit-2.svg", "alt": "Roadside kit in use at night, placeholder" },
+        { "src": "assets/img/products/roadside-ready-kit-3.svg", "alt": "Roadside kit items laid out, placeholder" }
+      ],
+      "addons": ["digital-tire-pressure-gauge", "magnetic-led-work-light"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }
+    },
+    {
+      "slug": "clean-cab-kit",
+      "name": "Clean Cab Kit",
+      "collection": "bundles",
+      "type": "bundle",
+      "sku": "CSS-BN-03",
+      "price": 54.99,
+      "battery": true,
+      "tags": ["rechargeable"],
+      "components": ["cordless-car-vacuum", "cleaning-gel-kit", "hanging-trash-can"],
+      "short": "Vacuum the floor, gel the vents, bag the trash. The inside of your car, back to how it looked at the dealer. Roughly.",
+      "benefits": [
+        "Covers floors, vents and the daily trash pile",
+        "Costs less than buying all three separately",
+        "Everything fits under a seat or in the trunk"
+      ],
+      "options": null,
+      "specs": [
+        ["Includes", "Cordless Handheld Car Vacuum; Cleaning Gel and Detailing Brush Kit; Hanging Car Trash Can"],
+        ["Ships as", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "tested": [
+        "Each item in this kit is tested on its own. See the product pages for results.",
+        "Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT]."
+      ],
+      "faq": [
+        ["Can I swap an item?", "Not in this kit. Buy items separately to mix and match."],
+        ["Do the items ship together?", "[VERIFY WITH SAMPLE: one package or separate packages]"]
+      ],
+      "video": "",
+      "images": [
+        { "src": "assets/img/products/clean-cab-kit-1.svg", "alt": "Clean Cab Kit with vacuum, cleaning gel and trash can, placeholder" },
+        { "src": "assets/img/products/clean-cab-kit-2.svg", "alt": "Clean cab kit in use inside a car, placeholder" },
+        { "src": "assets/img/products/clean-cab-kit-3.svg", "alt": "Clean cab kit items laid out, placeholder" }
+      ],
+      "addons": ["seat-gap-filler", "memory-foam-seat-cushion"],
+      "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }
+    }
+  ]
+}

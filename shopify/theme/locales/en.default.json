@@ -1,0 +1,18 @@
+{
+  "general": {
+    "skip": "Skip to content",
+    "cart": "Cart",
+    "close": "Close"
+  },
+  "products": {
+    "add_to_cart": "Add to cart",
+    "sold_out": "Sold out",
+    "tax_note": "Sales tax calculated at checkout."
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty. Your trunk probably is too.",
+    "checkout": "Checkout",
+    "tax_note": "Shipping and sales tax are calculated at checkout."
+  }
+}

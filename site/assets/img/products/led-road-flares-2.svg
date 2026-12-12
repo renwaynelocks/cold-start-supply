@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img" aria-label="Rechargeable LED Road Flares, 3-pack placeholder image">
+<rect width="900" height="900" fill="#CFE8FF"/>
+<rect x="24" y="24" width="852" height="852" fill="none" stroke="#0B1F33" stroke-opacity=".12" stroke-width="2" stroke-dasharray="10 10"/>
+<rect x="48" y="48" rx="18" width="300" height="44" fill="#FF6B1A"/>
+<text x="198" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#0B1F33" letter-spacing="2">PLACEHOLDER IMAGE</text>
+<g transform="translate(330 210) scale(2.4)" fill="none" stroke="#0B1F33" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12L92 86H8z"/><path d="M50 40v22M50 72v2"/></g>
+<text x="450" y="590" text-anchor="middle" font-family="'Arial Narrow', Arial, sans-serif" font-weight="700" font-size="46" fill="#0B1F33"><tspan x="450" dy="0">Rechargeable LED Road</tspan><tspan x="450" dy="52">Flares, 3-pack</tspan></text>
+<text x="450" y="820" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#4A5D70">In use · replace before launch</text>
+</svg>

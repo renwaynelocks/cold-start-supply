@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "landing-product",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

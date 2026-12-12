@@ -1,0 +1,29 @@
+<section class="page-head"><div class="container"><h1>{{ page.title | escape }}</h1><p>Questions about an order, a product or a return? Ask.</p></div></section>
+<div class="container two-col" style="padding-top:32px;padding-bottom:64px">
+  <div>
+    <h2>Email</h2>
+    <p><a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a></p>
+    <p>Hours: {{ settings.support_hours }}<br>We reply within {{ settings.response_time }}.</p>
+    {%- if page.content != blank -%}<div class="rte">{{ page.content }}</div>{%- endif -%}
+    <h2>Business details</h2>
+    <p>{{ shop.name }}<br>{{ settings.legal_name }}<br>{{ shop.address.summary }}</p>
+  </div>
+  <div>
+    <h2>Send a message</h2>
+    {%- form 'contact', id: 'contact-form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="notice notice--ok" role="status">Got it. We reply within {{ settings.response_time }}.</p>
+      {%- endif -%}
+      {%- if form.errors -%}<div class="notice notice--warn" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+      <div class="field"><label for="c-name">Name</label><input id="c-name" name="contact[name]" type="text" autocomplete="name" required value="{{ form.name }}"></div>
+      <div class="field"><label for="c-email">Email</label><input id="c-email" name="contact[email]" type="email" autocomplete="email" required value="{{ form.email }}"></div>
+      <div class="field"><label for="c-order">Order number (optional)</label><input id="c-order" name="contact[order]" type="text"></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="contact[body]" required>{{ form.body }}</textarea></div>
+      <button class="btn btn-primary" type="submit">Send</button>
+    {%- endform -%}
+  </div>
+</div>
+
+{% schema %}
+{ "name": "Contact", "settings": [] }
+{% endschema %}

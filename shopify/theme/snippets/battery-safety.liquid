@@ -1,0 +1,6 @@
+{%- if product.metafields.custom.battery_safety.value == true and settings.battery_safety_text != blank -%}
+  <div class="safety" role="note">
+    <strong>{% render 'icon', name: 'warn' %}Battery safety</strong>
+    <p>{{ settings.battery_safety_text }}</p>
+  </div>
+{%- endif -%}

@@ -1,0 +1,23 @@
+{%- if section.settings.enabled and section.settings.text != blank -%}
+  <div class="season-banner" id="season-banner">
+    <div class="container">
+      <p class="season-banner__text" style="margin:0">
+        {{ section.settings.text | escape }}
+        {%- if section.settings.link != blank %} <a href="{{ section.settings.link }}">{{ section.settings.link_text | default: 'Shop now' | escape }}</a>{% endif -%}
+      </p>
+      <button class="season-banner__close" type="button" aria-label="Close banner" data-close-banner>&times;</button>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Season banner",
+  "settings": [
+    { "type": "checkbox", "id": "enabled", "label": "Show season banner", "default": true },
+    { "type": "text", "id": "text", "label": "Text", "default": "Winter gear is in. Get set before the first hard frost." },
+    { "type": "text", "id": "link_text", "label": "Link text", "default": "Shop Winter Essentials" },
+    { "type": "url", "id": "link", "label": "Link" }
+  ]
+}
+{% endschema %}

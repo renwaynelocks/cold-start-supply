@@ -1,0 +1,27 @@
+{%- comment -%}
+  Order tracking page. Add a tracking app block here (e.g. a tracking app's "Order lookup" block)
+  in the theme editor. Without an app, the fallback text below points customers to their
+  shipping email and the order status page.
+{%- endcomment -%}
+<section class="page-head"><div class="container"><h1>{{ page.title | escape }}</h1><p>Where's your order? Let's find it.</p></div></section>
+<div class="container" style="max-width:640px;padding-top:32px;padding-bottom:64px">
+  {%- for block in section.blocks -%}
+    {%- case block.type -%}
+      {%- when '@app' -%}{% render block %}
+    {%- endcase -%}
+  {%- endfor -%}
+  {%- if section.blocks.size == 0 -%}
+    <div class="notice">Your shipping confirmation email has a tracking link. You can also <a href="{{ routes.account_url }}">sign in to your account</a> to see order status.</div>
+  {%- endif -%}
+  <h2 style="margin-top:32px;font-size:1.5rem">Good to know</h2>
+  <ul>
+    <li>Orders leave our warehouse in {{ settings.processing_time }}. You get a tracking link by email when it ships.</li>
+    <li>Delivery takes {{ settings.shipping_window }} after shipping.</li>
+    <li>Orders with several items can arrive in separate packages.</li>
+    <li>Tracking not moving for a few days? Email <a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a> with your order number.</li>
+  </ul>
+</div>
+
+{% schema %}
+{ "name": "Order tracking", "blocks": [{ "type": "@app" }], "settings": [] }
+{% endschema %}

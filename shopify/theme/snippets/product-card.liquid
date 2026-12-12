@@ -1,0 +1,27 @@
+{%- comment -%} Usage: {% render 'product-card', product: product %} {%- endcomment -%}
+{%- assign is_bundle = false -%}
+{%- if product.metafields.custom.bundle_components.value != blank -%}{%- assign is_bundle = true -%}{%- endif -%}
+<article class="card">
+  <a class="card__media" href="{{ product.url }}" tabindex="-1" aria-hidden="true">
+    {%- if product.featured_media -%}
+      {{ product.featured_media | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 1080px) 25vw, 50vw', alt: product.featured_media.alt | default: product.title }}
+    {%- else -%}
+      {{ 'product-1' | placeholder_svg_tag }}
+    {%- endif -%}
+    {%- if is_bundle -%}{% render 'bundle-savings', product: product, style: 'badge' %}{%- endif -%}
+  </a>
+  <div class="card__body">
+    <h3 class="card__title"><a href="{{ product.url }}">{{ product.title | escape }}</a></h3>
+    <div class="card__price">{{ product.price | money }}</div>
+    {%- if is_bundle -%}{% render 'bundle-savings', product: product, style: 'text' %}{%- endif -%}
+    <div class="card__actions">
+      {%- if product.has_only_default_variant -%}
+        <button class="btn btn-secondary btn-sm btn-block" type="button" data-quick-add="{{ product.selected_or_first_available_variant.id }}"{% unless product.available %} disabled{% endunless %} aria-label="Add {{ product.title | escape }} to cart">
+          {%- if product.available -%}Add to cart{%- else -%}Sold out{%- endif -%}
+        </button>
+      {%- else -%}
+        <a class="btn btn-secondary btn-sm btn-block" href="{{ product.url }}">Choose {{ product.options.first | downcase }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</article>

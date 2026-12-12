@@ -1,0 +1,22 @@
+{%- comment -%}
+  TRACKING SLOT (theme level)
+  ------------------------------------------------------------------
+  Pixels are NOT loaded here on purpose. On Shopify, events must also fire on checkout pages,
+  which theme code cannot reach. Use ONE of these (never both, or you double-count):
+
+  A) Recommended: official apps (Meta pixel + Conversions API via the "Facebook & Instagram"
+     channel, TikTok channel app, "Google & YouTube" app for GA4). They fire view content,
+     add to cart, initiate checkout and purchase, and respect Shopify's cookie banner.
+  B) Fallback: paste shopify/custom-pixel.js into Settings → Customer events → Add custom pixel.
+
+  This slot only outputs domain-verification tags, set in Theme settings → Tracking.
+{%- endcomment -%}
+{%- if settings.meta_domain_verification != blank -%}
+  <meta name="facebook-domain-verification" content="{{ settings.meta_domain_verification | escape }}">
+{%- endif -%}
+{%- if settings.google_site_verification != blank -%}
+  <meta name="google-site-verification" content="{{ settings.google_site_verification | escape }}">
+{%- endif -%}
+{%- if settings.pinterest_verification != blank -%}
+  <meta name="p:domain_verify" content="{{ settings.pinterest_verification | escape }}">
+{%- endif -%}

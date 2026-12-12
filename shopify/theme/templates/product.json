@@ -1,0 +1,46 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {}
+    },
+    "video": {
+      "type": "product-video",
+      "settings": {}
+    },
+    "faq": {
+      "type": "product-faq",
+      "settings": {},
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "When will my order ship?",
+            "answer": "<p>Orders leave our warehouse in [X\u2013Y business days]. Delivery in the US takes [X\u2013Y business days] after that. You get a tracking link by email when it ships.</p>"
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I return it?",
+            "answer": "<p>Yes. You have 30 days from delivery. Customer pays return shipping, unless the item arrived damaged, defective or wrong. Then we pay.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2"
+      ]
+    },
+    "addons": {
+      "type": "related-addons",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "video",
+    "faq",
+    "addons"
+  ]
+}

@@ -1,0 +1,38 @@
+<section class="page-head"><div class="container"><h1>{{ page.title | escape }}</h1><p>{{ section.settings.intro | escape }}</p></div></section>
+<article class="prose">
+  {%- if page.content != blank -%}<div class="rte">{{ page.content }}</div>{%- endif -%}
+  {%- for block in section.blocks -%}
+    {%- if block.type == 'heading' -%}
+      <h2 {{ block.shopify_attributes }}>{{ block.settings.title | escape }}</h2>
+    {%- else -%}
+      <details class="acc acc--q" {{ block.shopify_attributes }}><summary>{{ block.settings.question | escape }}</summary><div class="acc__body">{{ block.settings.answer }}</div></details>
+    {%- endif -%}
+  {%- endfor -%}
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- assign first = true -%}
+    {%- for block in section.blocks -%}{%- if block.type == 'qa' -%}
+      {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+      { "@type": "Question", "name": {{ block.settings.question | json }}, "acceptedAnswer": { "@type": "Answer", "text": {{ block.settings.answer | strip_html | json }} } }
+    {%- endif -%}{%- endfor -%}
+  ]
+}
+</script>
+
+{% schema %}
+{
+  "name": "FAQ",
+  "settings": [{ "type": "text", "id": "intro", "label": "Intro", "default": "Short answers to common questions." }],
+  "blocks": [
+    { "type": "heading", "name": "Group heading", "settings": [{ "type": "text", "id": "title", "label": "Heading" }] },
+    { "type": "qa", "name": "Question", "settings": [
+      { "type": "text", "id": "question", "label": "Question" },
+      { "type": "richtext", "id": "answer", "label": "Answer" }
+    ] }
+  ]
+}
+{% endschema %}

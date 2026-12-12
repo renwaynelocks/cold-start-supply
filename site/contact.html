@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Cold Start Supply</title>
+<meta name="description" content="Get in touch with Cold Start Supply about an order, a product or a return.">
+<link rel="canonical" href="https://www.coldstartsupply.com/contact.html">
+<meta property="og:site_name" content="Cold Start Supply">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Cold Start Supply">
+<meta property="og:description" content="Get in touch with Cold Start Supply about an order, a product or a return.">
+<meta property="og:url" content="https://www.coldstartsupply.com/contact.html">
+<meta property="og:image" content="https://www.coldstartsupply.com/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1F33">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<!-- TRACKING SLOTS: Meta Pixel (+ Conversions API), TikTok Pixel and GA4 are loaded by assets/js/tracking.js
+     only after cookie consent. Put the IDs in data/store.json → settings.tracking. -->
+<script src="assets/js/tracking.js" defer></script>
+<script src="assets/js/core.js" defer></script>
+<script src="assets/js/pages/forms.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="season-banner"></div>
+<header id="site-header" class="site-header"></header>
+<main id="main">
+<section class="page-head"><div class="container"><h1>Contact us</h1><p>Questions about an order, a product or a return? Ask.</p></div></section>
+<div class="container two-col" style="padding-top:32px;padding-bottom:64px">
+  <div>
+    <h2>Email</h2>
+    <p><a data-s-mailto href="#"></a></p>
+    <p>Hours: <span data-s="supportHours"></span><br>We reply within <span data-s="responseTime"></span>.</p>
+    <h2>Before you write</h2>
+    <ul>
+      <li>Where's my order? Check your shipping email or <a href="track-order.html">track your order</a>.</li>
+      <li>Returns: see our <a href="returns-policy.html">Returns Policy</a>.</li>
+      <li>Product questions: the <a href="faq.html">FAQ</a> may already have it.</li>
+    </ul>
+    <h2>Business details</h2>
+    <p><span data-s="storeName"></span><br><span data-s="legalName"></span><br><span data-s="businessAddress"></span></p>
+  </div>
+  <div>
+    <h2>Send a message</h2>
+    <form id="contact-form">
+      <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="c-order">Order number (optional)</label><input id="c-order" name="order" type="text"></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+      <button class="btn btn-primary" type="submit">Send</button>
+      <div id="contact-msg" role="status"></div>
+    </form>
+  </div>
+</div>
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

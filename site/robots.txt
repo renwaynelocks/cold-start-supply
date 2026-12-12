@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /checkout.html
+Disallow: /upsell.html
+Disallow: /admin.html
+Disallow: /landing.html
+
+Sitemap: https://www.coldstartsupply.com/sitemap.xml

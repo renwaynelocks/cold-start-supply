@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "main": {
+      "type": "link-in-bio",
+      "settings": {
+        "cta_link": "shopify://collections/winter-essentials",
+        "kits": [
+          "winter-survival-kit",
+          "roadside-ready-kit",
+          "clean-cab-kit"
+        ],
+        "products": [
+          "electric-ice-scraper",
+          "jump-starter-air-compressor",
+          "magnetic-snow-cover",
+          "cordless-car-vacuum"
+        ]
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -1,0 +1,79 @@
+{%- comment -%}
+  Collection page with Shopify storefront filtering + sorting.
+  Turn on filters in the free "Search & Discovery" app: Price, Product type, Tag (rechargeable, multi-pack, bundle).
+{%- endcomment -%}
+<section class="collection-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{ routes.root_url }}">Home</a></li><li aria-current="page">{{ collection.title | escape }}</li></ol></nav>
+    <h1>{{ collection.title | escape }}</h1>
+    {%- if collection.description != blank -%}<div class="muted" style="max-width:40em">{{ collection.description }}</div>{%- endif -%}
+  </div>
+</section>
+
+<div class="container">
+  {%- if section.settings.nav_menu != blank -%}
+    <nav class="collection-nav" aria-label="Collections">
+      {%- for link in section.settings.nav_menu.links -%}
+        <a class="chip" href="{{ link.url }}"{% if link.url == collection.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+      {%- endfor -%}
+    </nav>
+  {%- endif -%}
+
+  {%- paginate collection.products by 24 -%}
+  <form class="toolbar" id="collection-filters" method="get" action="{{ collection.url }}">
+    <div class="filters" role="group" aria-label="Filter products">
+      {%- for filter in collection.filters -%}
+        {%- case filter.type -%}
+          {%- when 'list', 'boolean' -%}
+            {%- for value in filter.values -%}
+              {%- if value.count > 0 or value.active -%}
+                <label class="chip">
+                  <input type="checkbox" name="{{ value.param_name }}" value="{{ value.value }}"{% if value.active %} checked{% endif %} class="visually-hidden">
+                  {{ value.label | escape }}
+                </label>
+              {%- endif -%}
+            {%- endfor -%}
+          {%- when 'price_range' -%}
+            <label class="chip">Min $<input type="number" name="{{ filter.min_value.param_name }}" value="{{ filter.min_value.value | money_without_currency | replace: ',', '' }}" min="0" style="width:64px;border:0" aria-label="Minimum price"></label>
+            <label class="chip">Max $<input type="number" name="{{ filter.max_value.param_name }}" value="{{ filter.max_value.value | money_without_currency | replace: ',', '' }}" min="0" style="width:64px;border:0" aria-label="Maximum price"></label>
+        {%- endcase -%}
+      {%- endfor -%}
+      {%- if collection.filters.size > 0 -%}<a class="chip" href="{{ collection.url }}?sort_by={{ collection.sort_by }}">Clear</a>{%- endif -%}
+    </div>
+    <div class="sort">
+      <label for="sort-by">Sort</label>
+      <select id="sort-by" name="sort_by">
+        {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
+        {%- for option in collection.sort_options -%}
+          <option value="{{ option.value }}"{% if option.value == sort_by %} selected{% endif %}>{{ option.name }}</option>
+        {%- endfor -%}
+      </select>
+    </div>
+    <noscript><button class="btn btn-secondary btn-sm" type="submit">Apply</button></noscript>
+  </form>
+
+  <p class="result-count">{{ collection.products_count }} {{ collection.products_count | pluralize: 'product', 'products' }}</p>
+
+  {%- if collection.products.size > 0 -%}
+    <div class="grid grid--4">
+      {%- for product in collection.products -%}{% render 'product-card', product: product %}{%- endfor -%}
+    </div>
+  {%- else -%}
+    <div class="empty"><p>Nothing matches those filters.</p><a class="btn btn-secondary" href="{{ collection.url }}">Clear filters</a></div>
+  {%- endif -%}
+
+  {%- if paginate.pages > 1 -%}
+    <nav class="breadcrumbs" style="justify-content:center;display:flex" aria-label="Pagination">{{ paginate | default_pagination }}</nav>
+  {%- endif -%}
+  {%- endpaginate -%}
+  <div style="height:48px"></div>
+</div>
+
+{% schema %}
+{
+  "name": "Collection",
+  "settings": [
+    { "type": "link_list", "id": "nav_menu", "label": "Collection chips menu", "info": "Shop all, Winter Essentials, Roadside Ready, Clean Cab, Protect and Secure, Bundles" }
+  ]
+}
+{% endschema %}

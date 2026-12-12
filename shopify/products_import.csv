@@ -1,0 +1,202 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,SEO Title,SEO Description,Status,Benefits (product.metafields.custom.benefits),Specs (product.metafields.custom.specs),How we tested (product.metafields.custom.how_we_tested),FAQ (product.metafields.custom.faq),Battery safety (product.metafields.custom.battery_safety),Video URL (product.metafields.custom.video_url)
+electric-ice-scraper,"Electric Ice Scraper, Cordless",<p>A spinning head does the scraping. You hold it and stand there. Charges up and waits in the door pocket for the first hard frost.</p>,Cold Start Supply,,Winter Essentials,"winter-essentials, rechargeable, cordless",FALSE,Title,Default Title,CSS-WE-01,0,,,deny,manual,44.99,,TRUE,TRUE,,,,"Electric Ice Scraper, Cordless | Cold Start Supply",A spinning head does the scraping. You hold it and stand there. Charges up and waits in the door pocket for the first hard frost.,draft,"Rotating scraper head means less elbow grease on thick frost
+Cordless and rechargeable, so no cable across the driveway
+Small enough for a door pocket or glovebox","Battery capacity | [VERIFY WITH SAMPLE]
+Charging port and cable | [VERIFY WITH SAMPLE]
+Run time per charge | [VERIFY WITH SAMPLE]
+Full charge time | [VERIFY WITH SAMPLE]
+Scraper head material | [VERIFY WITH SAMPLE]
+Weight | [VERIFY WITH SAMPLE]
+Dimensions | [VERIFY WITH SAMPLE]
+In the box | [VERIFY WITH SAMPLE]","Overnight frost: cleared a full windshield at [__°F]. Time: [ADD TEST RESULT].
+Battery: scraped until it quit. Windshields per charge: [ADD TEST RESULT].
+Glass check: inspected the windshield for marks after use. Result: [ADD TEST RESULT].","Will it scratch my windshield? | It is made for automotive glass. Clear off grit and sand first, like with any scraper. Do not use it on tint film or headlight lenses. [VERIFY WITH SAMPLE]
+Does it work on thick ice? | It is built for frost and thin ice. For a thick glaze, run the defroster or use de-icer spray first. [VERIFY WITH SAMPLE]
+Can I leave it in the car? | You can store it in the car, but charge it indoors at room temperature. Batteries hold less charge when very cold. [VERIFY WITH SAMPLE]",true,
+magnetic-snow-cover,Magnetic Windshield Snow Cover,"<p>Put it on at night. Peel it off in the morning. The snow and frost leave with it, and your scraper stays in the trunk.</p>",Cold Start Supply,,Winter Essentials,winter-essentials,FALSE,Size,Standard (most sedans),CSS-WE-02-1,0,,,deny,manual,24.99,,TRUE,TRUE,,,,Magnetic Windshield Snow Cover | Cold Start Supply,"Put it on at night. Peel it off in the morning. The snow and frost leave with it, and your scraper stays in the trunk.",draft,"Skip scraping on snowy, frosty mornings
+Magnetic edges help hold it in place [VERIFY WITH SAMPLE]
+Folds down into a storage pouch [VERIFY WITH SAMPLE]","Dimensions, Standard | [VERIFY WITH SAMPLE]
+Dimensions, Large | [VERIFY WITH SAMPLE]
+Material | [VERIFY WITH SAMPLE]
+How it attaches | [VERIFY WITH SAMPLE]
+Storage pouch included | [VERIFY WITH SAMPLE]","Overnight snow: left it on through [__ in] of snow. Morning clear-off time: [ADD TEST RESULT].
+Wind: checked whether it stayed put at [__ mph] gusts. Result: [ADD TEST RESULT].
+Paint check: looked for marks under the magnets after a week. Result: [ADD TEST RESULT].","Will the magnets scratch my paint? | Grit under any magnet can scratch paint. Wipe the edges of the hood and roof before you put it on. [VERIFY WITH SAMPLE: magnet coating]
+Which size do I need? | Standard fits most sedans and small cars. Large is for SUVs, trucks and minivans. Measure your windshield and compare it to the sizes in the specs. [VERIFY WITH SAMPLE]
+Can someone steal it? | Close the door flaps inside the car if your cover has them. That makes it hard to pull off. [VERIFY WITH SAMPLE]",false,
+magnetic-snow-cover,,,,,,,,,Large (SUVs and trucks),CSS-WE-02-2,0,,,deny,manual,24.99,,TRUE,TRUE,,,,,,,,,,,,
+snow-brush-ice-scraper,Extendable Snow Brush and Ice Scraper,"<p>Extends far enough to reach the middle of the roof. Brush on one end, scraper on the other. Your neighbors will notice.</p>",Cold Start Supply,,Winter Essentials,winter-essentials,FALSE,Title,Default Title,CSS-WE-03,0,,,deny,manual,29.99,,TRUE,TRUE,,,,Extendable Snow Brush and Ice Scraper | Cold Start Supply,"Extends far enough to reach the middle of the roof. Brush on one end, scraper on the other. Your neighbors will notice.",draft,"Telescoping handle reaches across SUV and truck roofs
+Brush clears the snow, built-in scraper handles the ice
+Collapses short enough for the trunk","Length, collapsed | [VERIFY WITH SAMPLE]
+Length, extended | [VERIFY WITH SAMPLE]
+Brush head width | [VERIFY WITH SAMPLE]
+Bristle material | [VERIFY WITH SAMPLE]
+Handle material | [VERIFY WITH SAMPLE]
+Pivoting head | [VERIFY WITH SAMPLE]","Roof reach: cleared the roof of a [vehicle model] from one side. Result: [ADD TEST RESULT].
+Lock check: extended and leaned on the handle to see if the lock slips. Result: [ADD TEST RESULT].
+Cold handling: used bare-handed at [__°F]. Notes: [ADD TEST RESULT].","Will the brush scratch my paint? | Brush loose snow, do not scrub. Keep the scraper end on glass only. [VERIFY WITH SAMPLE]
+Does it fit in a sedan trunk? | Collapsed length is [VERIFY WITH SAMPLE]. Check it against your trunk or back seat floor.",false,
+de-icer-spray,Windshield De-Icer Spray,"<p>Spray, wait a moment, wipe. For the mornings you forgot the cover. Small enough to live in the door pocket.</p>",Cold Start Supply,,Winter Essentials,"winter-essentials, under-10",FALSE,Title,Default Title,CSS-WE-04,0,,,deny,manual,9.99,,TRUE,TRUE,,,,Windshield De-Icer Spray | Cold Start Supply,"Spray, wait a moment, wipe. For the mornings you forgot the cover. Small enough to live in the door pocket.",draft,"Loosens ice so scraping takes less effort
+Use on windshields, windows and mirrors [VERIFY WITH SAMPLE]
+Fits in a door pocket","Size | [VERIFY WITH SAMPLE]
+Spray type (aerosol or trigger) | [VERIFY WITH SAMPLE]
+Ingredients and safety data sheet | [VERIFY WITH SAMPLE]
+Safe on rubber seals and paint | [VERIFY WITH SAMPLE]","Glazed windshield at [__°F]: time from spray to wipe-clear: [ADD TEST RESULT].
+Coverage: windshields per bottle: [ADD TEST RESULT].","Is it safe on my car's paint and seals? | Follow the label. Wipe overspray off paint and trim. [VERIFY WITH SAMPLE]
+Can I keep it in the car? | Check the label for storage temperatures. Keep away from heat sources and open flame. [VERIFY WITH SAMPLE]",false,
+sun-frost-shade,Foldable Sun and Frost Shade,"<p>Frost guard in winter, sun shade in summer. Folds into a disc you will lose under the seat, then find again in July.</p>",Cold Start Supply,,Winter Essentials,winter-essentials,FALSE,Size,Standard,CSS-WE-05-1,0,,,deny,manual,16.99,,TRUE,TRUE,,,,Foldable Sun and Frost Shade | Cold Start Supply,"Frost guard in winter, sun shade in summer. Folds into a disc you will lose under the seat, then find again in July.",draft,"One shade for both seasons [VERIFY WITH SAMPLE]
+Folds down small for storage
+Helps keep the dash and steering wheel from baking in summer","Unfolded size, Standard | [VERIFY WITH SAMPLE]
+Unfolded size, Large | [VERIFY WITH SAMPLE]
+Folded size | [VERIFY WITH SAMPLE]
+Material | [VERIFY WITH SAMPLE]
+Interior or exterior use | [VERIFY WITH SAMPLE]","Summer: dash surface temperature with and without the shade: [ADD TEST RESULT].
+Winter: frost on the glass overnight with and without the shade: [ADD TEST RESULT].",Which size do I need? | Measure your windshield and compare it to the sizes in the specs. [VERIFY WITH SAMPLE],false,
+sun-frost-shade,,,,,,,,,Large,CSS-WE-05-2,0,,,deny,manual,16.99,,TRUE,TRUE,,,,,,,,,,,,
+cordless-tire-inflator,Cordless Tire Inflator,"<p>Set the pressure, press start, walk around the car. No gas station air machine, no quarters, no cord to the dash.</p>",Cold Start Supply,,Roadside Ready,"roadside-ready, rechargeable, cordless",FALSE,Title,Default Title,CSS-RR-01,0,,,deny,manual,39.99,,TRUE,TRUE,,,,Cordless Tire Inflator | Cold Start Supply,"Set the pressure, press start, walk around the car. No gas station air machine, no quarters, no cord to the dash.",draft,"Set a target pressure and it shuts off when it gets there [VERIFY WITH SAMPLE]
+Rechargeable, so no cord to the 12V socket
+Also tops up bike tires and sports balls [VERIFY WITH SAMPLE]","Max pressure | [VERIFY WITH SAMPLE]
+Battery capacity | [VERIFY WITH SAMPLE]
+Tires per charge | [VERIFY WITH SAMPLE]
+Charging port and cable | [VERIFY WITH SAMPLE]
+Units (PSI, BAR, kPa) | [VERIFY WITH SAMPLE]
+Built-in light | [VERIFY WITH SAMPLE]
+Nozzle adapters included | [VERIFY WITH SAMPLE]","Top-up: took a car tire from [__] to [__] PSI. Time: [ADD TEST RESULT].
+Accuracy: compared its reading to a separate gauge. Difference: [ADD TEST RESULT].
+Battery: full top-ups per charge: [ADD TEST RESULT].","Can it fill a completely flat tire? | It is built for top-ups and slow leaks. A fully flat tire takes longer and may need a recharge mid-way. [VERIFY WITH SAMPLE]
+Does it work on truck tires? | Check the max pressure in the specs against your tire's sidewall rating. [VERIFY WITH SAMPLE]
+Does it get hot? | Compressors warm up. Let it rest between tires as the manual describes. [VERIFY WITH SAMPLE]",true,
+jump-starter-air-compressor,Jump Starter with Air Compressor,<p>Starts the car. Fills the tire. Charges your phone while you wait for your dignity to come back. No second car required.</p>,Cold Start Supply,,Roadside Ready,"roadside-ready, rechargeable, cordless",FALSE,Title,Default Title,CSS-RR-02,0,,,deny,manual,74.99,,TRUE,TRUE,,,,Jump Starter with Air Compressor | Cold Start Supply,Starts the car. Fills the tire. Charges your phone while you wait for your dignity to come back. No second car required.,draft,"Jump-start without flagging down a stranger [VERIFY WITH SAMPLE: engine size]
+Built-in air compressor for low tires
+USB output to charge your phone [VERIFY WITH SAMPLE]","Peak current | [VERIFY WITH SAMPLE]
+Engine compatibility (gas and diesel, liters) | [VERIFY WITH SAMPLE]
+Battery capacity | [VERIFY WITH SAMPLE]
+Compressor max pressure | [VERIFY WITH SAMPLE]
+Clamp safety protections | [VERIFY WITH SAMPLE]
+USB outputs | [VERIFY WITH SAMPLE]
+Operating temperature range | [VERIFY WITH SAMPLE]
+Weight | [VERIFY WITH SAMPLE]","Dead battery: started a [vehicle and engine size] with a drained battery at [__°F]. Result: [ADD TEST RESULT].
+Compressor: took a tire from [__] to [__] PSI. Time: [ADD TEST RESULT].
+Shelf charge: charge level after [__] weeks in the trunk: [ADD TEST RESULT].","Will it start my truck? | Check engine compatibility in the specs. Larger and diesel engines need more power. [VERIFY WITH SAMPLE]
+How often should I recharge it? | Top it up every few months and after every use. [VERIFY WITH SAMPLE: recommended interval]
+What if I connect the clamps the wrong way? | Follow the manual every time: red to positive, black to ground. Check the specs for reverse-polarity protection. [VERIFY WITH SAMPLE]",true,
+window-breaker-seatbelt-cutter,2-in-1 Window Breaker and Seatbelt Cutter,<p>Two tools you hope you never use. Keep it where you can reach it while buckled in. Not the glovebox you can't open upside down.</p>,Cold Start Supply,,Roadside Ready,"roadside-ready, under-20",FALSE,Title,Default Title,CSS-RR-03,0,,,deny,manual,14.99,,TRUE,TRUE,,,,2-in-1 Window Breaker and Seatbelt Cutter | Cold Start Supply,Two tools you hope you never use. Keep it where you can reach it while buckled in. Not the glovebox you can't open upside down.,draft,"Breaker tip for tempered side windows [VERIFY WITH SAMPLE]
+Recessed blade cuts a jammed seatbelt
+Small enough for a keychain or visor clip [VERIFY WITH SAMPLE]","Breaker type (spring-loaded or hammer) | [VERIFY WITH SAMPLE]
+Blade | [VERIFY WITH SAMPLE]
+Mounting (keychain, visor or console) | [VERIFY WITH SAMPLE]
+Dimensions | [VERIFY WITH SAMPLE]","Seatbelt: cut a scrap seatbelt. Strokes to cut: [ADD TEST RESULT].
+Glass: broke a tempered side window at a scrapyard. Result: [ADD TEST RESULT].","Will it break a windshield? | No. Windshields are laminated glass, which is built not to shatter. Window breakers are made for tempered side and rear windows.
+Does it work on every side window? | Some newer cars use laminated glass on the side windows too, which these tools cannot break. Check your owner's manual or look for 'laminated' on the glass label.
+Where should I keep it? | Somewhere you can reach with your seatbelt on: keychain, visor or center console.",false,
+led-road-flares,"Rechargeable LED Road Flares, 3-pack","<p>Three LED flares that make you visible on a dark shoulder. No fire, no smoke, no burnt fingers. Recharge and reuse.</p>",Cold Start Supply,,Roadside Ready,"roadside-ready, rechargeable, multi-pack",FALSE,Title,Default Title,CSS-RR-04,0,,,deny,manual,34.99,,TRUE,TRUE,,,,"Rechargeable LED Road Flares, 3-pack | Cold Start Supply","Three LED flares that make you visible on a dark shoulder. No fire, no smoke, no burnt fingers. Recharge and reuse.",draft,"Rechargeable, so no disposable flares to replace
+Several flash modes for different situations [VERIFY WITH SAMPLE]
+Magnetic base sticks to the car body [VERIFY WITH SAMPLE]","Pack size | 3 flares
+Light modes | [VERIFY WITH SAMPLE]
+Run time per charge | [VERIFY WITH SAMPLE]
+Charging method | [VERIFY WITH SAMPLE]
+Water resistance | [VERIFY WITH SAMPLE]
+Magnetic base | [VERIFY WITH SAMPLE]","Visibility: checked how far away they are visible at night on a rural road: [ADD TEST RESULT].
+Run time: hours on the steady-flash mode: [ADD TEST RESULT].
+Durability: dropped from [__ ft] onto asphalt. Result: [ADD TEST RESULT].","Can I drive over them? | Check the specs for crush resistance before you rely on it. [VERIFY WITH SAMPLE]
+Do they replace reflective triangles? | Local rules vary, especially for commercial vehicles. Check what your state requires.",true,
+magnetic-led-work-light,Magnetic LED Work Light,"<p>Sticks to the hood, the wheel well or the fridge. Both hands free for the actual work. Your phone flashlight can retire.</p>",Cold Start Supply,,Roadside Ready,"roadside-ready, rechargeable, cordless",FALSE,Title,Default Title,CSS-RR-05,0,,,deny,manual,24.99,,TRUE,TRUE,,,,Magnetic LED Work Light | Cold Start Supply,"Sticks to the hood, the wheel well or the fridge. Both hands free for the actual work. Your phone flashlight can retire.",draft,"Magnetic base frees up both hands
+Rechargeable, no loose batteries rattling in the glovebox
+Adjustable head points light where you need it [VERIFY WITH SAMPLE]","Brightness | [VERIFY WITH SAMPLE]
+Run time per charge | [VERIFY WITH SAMPLE]
+Charging port | [VERIFY WITH SAMPLE]
+Light modes | [VERIFY WITH SAMPLE]
+Hook or stand | [VERIFY WITH SAMPLE]","Night tire change: lit a wheel well from the fender. Notes: [ADD TEST RESULT].
+Magnet hold: stayed put upside down under the hood. Result: [ADD TEST RESULT].",Will the magnet scratch paint? | Wipe the surface first. Grit under any magnet can scratch. [VERIFY WITH SAMPLE: magnet coating],true,
+roadside-emergency-kit,14-Piece Roadside Emergency Kit,"<p>Fourteen things you want in the trunk and will forget until you need them. One bag. Zip it, stash it, stop thinking about it.</p>",Cold Start Supply,,Roadside Ready,"roadside-ready, multi-pack",FALSE,Title,Default Title,CSS-RR-06,0,,,deny,manual,39.99,,TRUE,TRUE,,,,14-Piece Roadside Emergency Kit | Cold Start Supply,"Fourteen things you want in the trunk and will forget until you need them. One bag. Zip it, stash it, stop thinking about it.",draft,"One bag for the most common roadside problems
+Keeps loose gear from rolling around the trunk
+A sensible gift for a new driver","Pieces | 14
+Full contents list | [VERIFY WITH SAMPLE: list all 14 items]
+Jumper cable gauge and length (if included) | [VERIFY WITH SAMPLE]
+Case dimensions | [VERIFY WITH SAMPLE]","Contents: unpacked and checked every item against the list: [ADD TEST RESULT].
+Use: [describe the item you used and what happened]: [ADD TEST RESULT].","What's inside? | The full list of 14 items is in the specs. [VERIFY WITH SAMPLE]
+Does it include batteries? | [VERIFY WITH SAMPLE]",false,
+digital-tire-pressure-gauge,Digital Tire Pressure Gauge,"<p>Kicking the tire is not a measurement. Press it on the valve, read the number, get on with your day.</p>",Cold Start Supply,,Roadside Ready,"roadside-ready, under-20",FALSE,Title,Default Title,CSS-RR-07,0,,,deny,manual,14.99,,TRUE,TRUE,,,,Digital Tire Pressure Gauge | Cold Start Supply,"Kicking the tire is not a measurement. Press it on the valve, read the number, get on with your day.",draft,"Clear digital readout, no squinting at a pencil gauge
+Backlit display for checks in the dark [VERIFY WITH SAMPLE]
+Fits in a glovebox or door pocket","Measuring range | [VERIFY WITH SAMPLE]
+Units | [VERIFY WITH SAMPLE]
+Battery type | [VERIFY WITH SAMPLE]
+Auto shut-off | [VERIFY WITH SAMPLE]","Accuracy: compared readings against a reference gauge on 4 tires: [ADD TEST RESULT].
+Repeatability: same tire, 5 readings in a row: [ADD TEST RESULT].","When should I check my tires? | Check them cold, before driving, at least once a month and when the temperature drops sharply. Use the pressure on your driver's door jamb sticker, not the number on the tire.",false,
+cordless-car-vacuum,Cordless Handheld Car Vacuum,"<p>Crumbs under the seat, sand in the footwell, glitter from a party you didn't attend. Cordless, so you reach all of it.</p>",Cold Start Supply,,Clean Cab,"clean-cab, rechargeable, cordless",FALSE,Title,Default Title,CSS-CC-01,0,,,deny,manual,34.99,,TRUE,TRUE,,,,Cordless Handheld Car Vacuum | Cold Start Supply,"Crumbs under the seat, sand in the footwell, glitter from a party you didn't attend. Cordless, so you reach all of it.",draft,"Cordless, so you reach under seats without an extension cord
+Crevice tool for seat gaps and cupholders [VERIFY WITH SAMPLE]
+Washable filter [VERIFY WITH SAMPLE]","Suction power | [VERIFY WITH SAMPLE]
+Run time per charge | [VERIFY WITH SAMPLE]
+Charging port and cable | [VERIFY WITH SAMPLE]
+Dust cup capacity | [VERIFY WITH SAMPLE]
+Attachments included | [VERIFY WITH SAMPLE]
+Weight | [VERIFY WITH SAMPLE]","Footwell: sand and cereal test on carpet mats. Notes: [ADD TEST RESULT].
+Battery: minutes of run time on a full charge: [ADD TEST RESULT].
+Noise: [ADD TEST RESULT].","Can it pick up liquids? | No, unless the manual says it is wet and dry rated. [VERIFY WITH SAMPLE]
+How do I clean the filter? | Follow the manual. Let it dry fully before putting it back. [VERIFY WITH SAMPLE]",true,
+cleaning-gel-kit,Cleaning Gel and Detailing Brush Kit,<p>Press the gel into vents and cupholders and it lifts out the dust. The brushes handle the buttons and seams. Oddly satisfying.</p>,Cold Start Supply,,Clean Cab,"clean-cab, under-20",FALSE,Title,Default Title,CSS-CC-02,0,,,deny,manual,17.99,,TRUE,TRUE,,,,Cleaning Gel and Detailing Brush Kit | Cold Start Supply,Press the gel into vents and cupholders and it lifts out the dust. The brushes handle the buttons and seams. Oddly satisfying.,draft,"Gets into vents, seams and cupholders that cloths miss
+Reusable until the gel darkens [VERIFY WITH SAMPLE]
+Soft brushes for the dash, screens and trim [VERIFY WITH SAMPLE]","Gel amount | [VERIFY WITH SAMPLE]
+Brushes included | [VERIFY WITH SAMPLE]
+Scent | [VERIFY WITH SAMPLE]
+Surfaces to avoid | [VERIFY WITH SAMPLE]","Vents: cleaned all dash vents in a [vehicle model]. Time: [ADD TEST RESULT].
+Residue: checked surfaces for sticky residue after use, including on a hot day: [ADD TEST RESULT].","Does it leave residue? | Do not leave it sitting on hot surfaces or fabric. Press and lift. [VERIFY WITH SAMPLE]
+How long does the gel last? | Until it turns dark and stops picking up dust. Keep the lid closed between uses. [VERIFY WITH SAMPLE]",false,
+hanging-trash-can,Hanging Car Trash Can,"<p>A home for receipts, wrappers and that one napkin. Hangs off the seat back or console, so the floor stays a floor.</p>",Cold Start Supply,,Clean Cab,"clean-cab, under-20",FALSE,Title,Default Title,CSS-CC-03,0,,,deny,manual,14.99,,TRUE,TRUE,,,,Hanging Car Trash Can | Cold Start Supply,"A home for receipts, wrappers and that one napkin. Hangs off the seat back or console, so the floor stays a floor.",draft,"Lid keeps trash out of sight
+Leak-resistant lining [VERIFY WITH SAMPLE]
+Straps to a headrest, console or glovebox [VERIFY WITH SAMPLE]","Capacity | [VERIFY WITH SAMPLE]
+Material | [VERIFY WITH SAMPLE]
+Mounting options | [VERIFY WITH SAMPLE]
+Dimensions | [VERIFY WITH SAMPLE]","Daily use: one week of commuting. Notes: [ADD TEST RESULT].
+Leak check: spilled a half cup of water inside. Result: [ADD TEST RESULT].",Can I use bag liners? | [VERIFY WITH SAMPLE],false,
+seat-gap-filler,"Car Seat Gap Filler, 2-pack","<p>Closes the void between the seat and the console. Phones, fries and keys stay where you can reach them.</p>",Cold Start Supply,,Clean Cab,"clean-cab, multi-pack, under-20",FALSE,Color,Black,CSS-CC-04-1,0,,,deny,manual,16.99,,TRUE,TRUE,,,,"Car Seat Gap Filler, 2-pack | Cold Start Supply","Closes the void between the seat and the console. Phones, fries and keys stay where you can reach them.",draft,"Catches phones, keys and coins before they drop
+Slot for the seatbelt buckle [VERIFY WITH SAMPLE]
+Wipes clean","Pack size | 2
+Material | [VERIFY WITH SAMPLE]
+Length | [VERIFY WITH SAMPLE]
+Fits gap widths | [VERIFY WITH SAMPLE]","Fit: installed in a [vehicle model] and a [vehicle model]. Notes: [ADD TEST RESULT].
+Drop test: dropped a phone next to the seat 10 times. Caught: [ADD TEST RESULT].",Will it fit my car? | It fits many vehicles. Check the gap widths in the specs. It may not fit seats with side airbags in the seat edge; check your manual and do not block airbag deployment. [VERIFY WITH SAMPLE],false,
+seat-gap-filler,,,,,,,,,Beige,CSS-CC-04-2,0,,,deny,manual,16.99,,TRUE,TRUE,,,,,,,,,,,,
+memory-foam-seat-cushion,Memory Foam Seat Cushion,<p>For long commutes and road trips. A softer seat than the factory foam has become. No promises about traffic.</p>,Cold Start Supply,,Clean Cab,clean-cab,FALSE,Color,Black,CSS-CC-05-1,0,,,deny,manual,34.99,,TRUE,TRUE,,,,Memory Foam Seat Cushion | Cold Start Supply,For long commutes and road trips. A softer seat than the factory foam has become. No promises about traffic.,draft,"Memory foam adds cushion on long drives
+Non-slip bottom keeps it from sliding [VERIFY WITH SAMPLE]
+Removable, washable cover [VERIFY WITH SAMPLE]","Dimensions | [VERIFY WITH SAMPLE]
+Thickness | [VERIFY WITH SAMPLE]
+Foam type | [VERIFY WITH SAMPLE]
+Cover material and care | [VERIFY WITH SAMPLE]","Road trip: [__] hours of driving on it. Notes: [ADD TEST RESULT].
+Cold morning: how stiff it gets at [__°F]: [ADD TEST RESULT].","Will it change my driving position? | It raises you slightly. Readjust your seat and mirrors before driving. [VERIFY WITH SAMPLE: thickness]
+Does it work on heated seats? | It will block some of the heat. [VERIFY WITH SAMPLE]",false,
+memory-foam-seat-cushion,,,,,,,,,Gray,CSS-CC-05-2,0,,,deny,manual,34.99,,TRUE,TRUE,,,,,,,,,,,,
+door-lock-striker-covers,"Door Lock Striker Covers, 4-pack",<p>Covers the bare metal latch striker on each door. Cleaner look every time you open the door. Takes a minute to fit.</p>,Cold Start Supply,,Protect and Secure,"protect-secure, multi-pack",FALSE,Title,Default Title,CSS-PS-01,0,,,deny,manual,24.99,,TRUE,TRUE,,,,"Door Lock Striker Covers, 4-pack | Cold Start Supply",Covers the bare metal latch striker on each door. Cleaner look every time you open the door. Takes a minute to fit.,draft,"Hides the exposed striker on each door
+Fits in seconds, no tools needed [VERIFY WITH SAMPLE]
+Four in a pack, one per door","Pack size | 4
+Material | [VERIFY WITH SAMPLE]
+Vehicle compatibility | [VERIFY WITH SAMPLE]
+Installation | [VERIFY WITH SAMPLE]","Fit: installed on a [vehicle model]. Door closes normally: [ADD TEST RESULT].
+Durability: [__] weeks of daily use. Notes: [ADD TEST RESULT].",Will they fit my car? | Check vehicle compatibility in the specs before you order. Make sure every door still latches fully after fitting. [VERIFY WITH SAMPLE],false,
+faraday-key-fob-pouch,"Faraday Key Fob Pouch, 2-pack",<p>Keyless entry is convenient for you. It can be for a thief with a relay device too. Drop the fob in the pouch at night.</p>,Cold Start Supply,,Protect and Secure,"protect-secure, multi-pack, under-20",FALSE,Title,Default Title,CSS-PS-02,0,,,deny,manual,14.99,,TRUE,TRUE,,,,"Faraday Key Fob Pouch, 2-pack | Cold Start Supply",Keyless entry is convenient for you. It can be for a thief with a relay device too. Drop the fob in the pouch at night.,draft,"Blocks the fob signal when closed [VERIFY WITH SAMPLE: test it]
+Two pouches: one per fob, or one for your phone [VERIFY WITH SAMPLE: size]
+Slim enough for a pocket or bag","Pack size | 2
+Interior dimensions | [VERIFY WITH SAMPLE]
+Closure type | [VERIFY WITH SAMPLE]
+Material | [VERIFY WITH SAMPLE]","Door test: fob sealed in the pouch, standing next to the car. Car unlocked: [ADD TEST RESULT].
+Phone test: phone sealed inside, called it. Rang: [ADD TEST RESULT].","How do I know it's working? | Seal your fob inside, walk up to your car and try the door handle. If the car stays locked, it's working. Do this every few months; pouches wear out.
+Does it fit my fob? | Check the interior dimensions in the specs against your fob. [VERIFY WITH SAMPLE]",false,
+winter-survival-kit,Winter Survival Kit,"<p>Cover on at night, scraper and spray for the mornings you forgot. Everything for frozen glass in one order.</p>",Cold Start Supply,,Bundles,"bundles, bundle, rechargeable",FALSE,Snow cover size,Standard (most sedans),CSS-BN-01-1,0,,,deny,manual,69.99,,TRUE,TRUE,,,,Winter Survival Kit | Cold Start Supply,"Cover on at night, scraper and spray for the mornings you forgot. Everything for frozen glass in one order.",draft,"Covers prevention, scraping and stubborn ice
+Costs less than buying all three separately
+One box to stash before the first frost","Includes | Electric Ice Scraper, Cordless; Magnetic Windshield Snow Cover; Windshield De-Icer Spray
+Ships as | [VERIFY WITH SAMPLE: one package or separate packages]","Each item in this kit is tested on its own. See the product pages for results.
+Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT].","Can I swap an item? | Not in this kit. Buy items separately to mix and match.
+Do the items ship together? | [VERIFY WITH SAMPLE: one package or separate packages]",true,
+winter-survival-kit,,,,,,,,,Large (SUVs and trucks),CSS-BN-01-2,0,,,deny,manual,69.99,,TRUE,TRUE,,,,,,,,,,,,
+roadside-ready-kit,Roadside Ready Kit,"<p>Air for the tire, light for the shoulder, a way out if it comes to that. The trunk kit you set up once.</p>",Cold Start Supply,,Bundles,"bundles, bundle, rechargeable",FALSE,Title,Default Title,CSS-BN-02,0,,,deny,manual,74.99,,TRUE,TRUE,,,,Roadside Ready Kit | Cold Start Supply,"Air for the tire, light for the shoulder, a way out if it comes to that. The trunk kit you set up once.",draft,"Handles low tires, visibility and emergency exit
+Costs less than buying all three separately
+Set it up once and forget it's there","Includes | Cordless Tire Inflator; 2-in-1 Window Breaker and Seatbelt Cutter; Rechargeable LED Road Flares, 3-pack
+Ships as | [VERIFY WITH SAMPLE: one package or separate packages]","Each item in this kit is tested on its own. See the product pages for results.
+Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT].","Can I swap an item? | Not in this kit. Buy items separately to mix and match.
+Do the items ship together? | [VERIFY WITH SAMPLE: one package or separate packages]",true,
+clean-cab-kit,Clean Cab Kit,"<p>Vacuum the floor, gel the vents, bag the trash. The inside of your car, back to how it looked at the dealer. Roughly.</p>",Cold Start Supply,,Bundles,"bundles, bundle, rechargeable",FALSE,Title,Default Title,CSS-BN-03,0,,,deny,manual,54.99,,TRUE,TRUE,,,,Clean Cab Kit | Cold Start Supply,"Vacuum the floor, gel the vents, bag the trash. The inside of your car, back to how it looked at the dealer. Roughly.",draft,"Covers floors, vents and the daily trash pile
+Costs less than buying all three separately
+Everything fits under a seat or in the trunk","Includes | Cordless Handheld Car Vacuum; Cleaning Gel and Detailing Brush Kit; Hanging Car Trash Can
+Ships as | [VERIFY WITH SAMPLE: one package or separate packages]","Each item in this kit is tested on its own. See the product pages for results.
+Kit check: packed and shipped a full kit to ourselves. Arrived complete: [ADD TEST RESULT].","Can I swap an item? | Not in this kit. Buy items separately to mix and match.
+Do the items ship together? | [VERIFY WITH SAMPLE: one package or separate packages]",true,
