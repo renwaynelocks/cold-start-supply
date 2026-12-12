@@ -1,5 +1,7 @@
 # Cold Start Supply: storefront
 
+**Live store:** https://renwaynelocks.github.io/cold-start-supply/site/
+
 > **Preview prices.** Every product, price, image, description and spec in this project is a **placeholder** for previewing the site. Nothing has been confirmed with a supplier. Edit everything in one file: `site/data/store.json`. The live site never shows this note; the preview admin page (`site/admin.html`) does.
 
 *Ready before you turn the key.* A US dropshipping store for car gear: winter mornings, roadside emergencies and a clean cab.
