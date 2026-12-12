@@ -6,8 +6,12 @@
 
 ## 1. Preview the static site (2 minutes)
 
+Public preview (GitHub Pages, once switched on): https://renwaynelocks.github.io/cold-start-supply/site/
+
+To run it on your own computer:
+
 ```bash
-cd cold-start-supply/site
+cd site
 npx serve .            # or: python3 -m http.server 8080
 ```
 

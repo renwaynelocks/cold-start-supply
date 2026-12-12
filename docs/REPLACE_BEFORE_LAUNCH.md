@@ -15,7 +15,7 @@ grep -rno '\[[^]]*\]' site/*.html site/data/store.json shopify/theme | grep -v '
 | `[Legal business name, e.g. Cold Start Supply LLC]` | store.json `legalName`; Shopify theme setting `legal_name` | Your registered entity |
 | `[Business mailing address]` | store.json `businessAddress`; Shopify Settings → General | Real address (a mailbox service works; needed for CAN-SPAM in emails) |
 | `support@coldstartsupply.com` | store.json `contactEmail`; theme setting | An inbox on a domain you own |
-| `https://renwaynelocks.github.io/locksmith-tracker/cold-start-supply/site` (temporary public preview on GitHub Pages) | store.json `siteUrl`, plus the canonical and og: tags at the top of every `site/*.html` (search and replace); then rerun `node tools/build.mjs` (sitemap, robots) | Your real domain |
+| `https://renwaynelocks.github.io/cold-start-supply/site` (temporary public preview on GitHub Pages) | store.json `siteUrl`, plus the canonical and og: tags at the top of every `site/*.html` (search and replace); then rerun `node tools/build.mjs` (sitemap, robots) | Your real domain |
 | `[Mon–Fri, 9am–5pm ET]`, `[1 business day]` | store.json `supportHours`, `responseTime` | Hours and reply time you can keep |
 | Social links `[yourhandle]` / `[yourpage]` | store.json `social`; theme settings → Social | Real profile URLs (delete any you won't use) |
 | Social icons | `core.js` `SOCIAL`, `snippets/icon.liquid` | Simplified glyphs; swap in official brand marks if you prefer |
