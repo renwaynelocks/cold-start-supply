@@ -4,4 +4,4 @@ Disallow: /upsell.html
 Disallow: /admin.html
 Disallow: /landing.html
 
-Sitemap: https://www.coldstartsupply.com/sitemap.xml
+Sitemap: https://renwaynelocks.github.io/locksmith-tracker/cold-start-supply/site/sitemap.xml
