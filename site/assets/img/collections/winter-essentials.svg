@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Winter Essentials placeholder image">
-<rect width="600" height="600" fill="#CFE8FF"/>
-<rect x="20" y="20" rx="14" width="250" height="38" fill="#FF6B1A"/>
-<text x="145" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#0B1F33" letter-spacing="2">PLACEHOLDER IMAGE</text>
-<g transform="translate(200 150) scale(2)" fill="none" stroke="#0B1F33" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 10v80M15.4 30l69.2 40M15.4 70l69.2-40M50 22l-8-8M50 22l8-8M50 78l-8 8M50 78l8 8M24 35l-11 3M24 35l-3-11M76 65l11-3M76 65l3 11M24 65l-11-3M24 65l-3 11M76 35l11 3M76 35l3-11"/></g>
-</svg>

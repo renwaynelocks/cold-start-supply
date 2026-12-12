@@ -31,7 +31,7 @@ grep -rno '\[[^]]*\]' site/*.html site/data/store.json shopify/theme | grep -v '
 | Benefit bullets | 66 | Remove any your sample doesn't support |
 | `[VERIFY WITH SAMPLE]` specs, benefits and FAQ answers | 155 | Measure or confirm each one on your sample. Delete a row rather than guess. |
 | `[ADD TEST RESULT]`, `[__]`, `[__°F]`, `[__ in]`, `[__ mph]`, `[__ ft]`, `[vehicle model]`, `[vehicle and engine size]` in "How we tested it" | 48+ | Do the test, write what happened. Remove any test you didn't do. "Gear we test before we sell" must stay true. |
-| Placeholder images (`assets/img/products/*.svg`, `assets/img/collections/*.svg`) | 71 | Real photos on white or ice-blue backgrounds, WebP/JPG, ≥1200px, descriptive `alt` text |
+| Illustrated product images (`assets/img/products/*.jpg`, 2 per product) and collection tiles (`assets/img/collections/*.jpg`) | 49 | Drawn by `tools/images.mjs` so ad tools have something to scan. They are not photos of the real items: replace with real photos on white or ice-blue backgrounds, WebP/JPG, ≥1200px, and update `alt` text in `store.json` |
 | Hero (`assets/img/hero-cold-morning.svg`) | 1 | Cold morning-light photo, ≥2000×1125, WebP, under ~250 KB |
 | `video` fields (empty) | 22 | 15–30s vertical clips (MP4 or YouTube). Landing pages need them most. |
 | Variants (`options`) | 6 products | Match what the supplier actually stocks |

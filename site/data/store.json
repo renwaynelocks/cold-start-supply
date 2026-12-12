@@ -76,35 +76,35 @@
       "name": "Winter Essentials",
       "short": "Frost, snow and ice. Handled before your coffee cools.",
       "description": "Scrapers, covers and sprays for cold mornings. Less standing in the driveway, more driving.",
-      "image": "assets/img/collections/winter-essentials.svg"
+      "image": "assets/img/collections/winter-essentials.jpg"
     },
     {
       "slug": "roadside-ready",
       "name": "Roadside Ready",
       "short": "Flat tire, dead battery, dark shoulder. Covered.",
       "description": "The gear you want in the trunk the one night you need it. Inflators, jump starters, lights and the tools nobody thinks about until they do.",
-      "image": "assets/img/collections/roadside-ready.svg"
+      "image": "assets/img/collections/roadside-ready.jpg"
     },
     {
       "slug": "clean-cab",
       "name": "Clean Cab",
       "short": "Crumbs, wrappers and the void between the seats.",
       "description": "Vacuums, gels and organizers that keep the inside of your car from turning into a second junk drawer.",
-      "image": "assets/img/collections/clean-cab.svg"
+      "image": "assets/img/collections/clean-cab.jpg"
     },
     {
       "slug": "protect-secure",
       "name": "Protect and Secure",
       "short": "Small upgrades that keep things where they belong.",
       "description": "Simple add-ons for your doors and your keys. Nothing complicated. That's the point.",
-      "image": "assets/img/collections/protect-secure.svg"
+      "image": "assets/img/collections/protect-secure.jpg"
     },
     {
       "slug": "bundles",
       "name": "Bundles",
       "short": "Three things that work together. Priced below the sum of their parts.",
       "description": "Kits we put together so you don't have to. Each one costs less than buying the pieces separately.",
-      "image": "assets/img/collections/bundles.svg"
+      "image": "assets/img/collections/bundles.jpg"
     }
   ],
 
@@ -147,9 +147,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/electric-ice-scraper-1.svg", "alt": "Electric Ice Scraper, Cordless, product photo placeholder" },
-        { "src": "assets/img/products/electric-ice-scraper-2.svg", "alt": "Electric Ice Scraper clearing frost from a windshield, placeholder" },
-        { "src": "assets/img/products/electric-ice-scraper-3.svg", "alt": "Electric Ice Scraper charging port and scraper head detail, placeholder" }
+        { "src": "assets/img/products/electric-ice-scraper-1.jpg", "alt": "Electric Ice Scraper, Cordless, product illustration on a white background" },
+        { "src": "assets/img/products/electric-ice-scraper-2.jpg", "alt": "Electric Ice Scraper, Cordless, illustration with product name" }
       ],
       "addons": ["de-icer-spray", "magnetic-snow-cover", "winter-survival-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -189,9 +188,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/magnetic-snow-cover-1.svg", "alt": "Magnetic Windshield Snow Cover, product photo placeholder" },
-        { "src": "assets/img/products/magnetic-snow-cover-2.svg", "alt": "Snow cover fitted on a car windshield, placeholder" },
-        { "src": "assets/img/products/magnetic-snow-cover-3.svg", "alt": "Snow cover magnet edge detail, placeholder" }
+        { "src": "assets/img/products/magnetic-snow-cover-1.jpg", "alt": "Magnetic Windshield Snow Cover, product illustration on a white background" },
+        { "src": "assets/img/products/magnetic-snow-cover-2.jpg", "alt": "Magnetic Windshield Snow Cover, illustration with product name" }
       ],
       "addons": ["de-icer-spray", "electric-ice-scraper", "winter-survival-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -231,9 +229,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/snow-brush-ice-scraper-1.svg", "alt": "Extendable Snow Brush and Ice Scraper, product photo placeholder" },
-        { "src": "assets/img/products/snow-brush-ice-scraper-2.svg", "alt": "Snow brush extended to clear a car roof, placeholder" },
-        { "src": "assets/img/products/snow-brush-ice-scraper-3.svg", "alt": "Scraper blade and handle lock detail, placeholder" }
+        { "src": "assets/img/products/snow-brush-ice-scraper-1.jpg", "alt": "Extendable Snow Brush and Ice Scraper, product illustration on a white background" },
+        { "src": "assets/img/products/snow-brush-ice-scraper-2.jpg", "alt": "Extendable Snow Brush and Ice Scraper, illustration with product name" }
       ],
       "addons": ["de-icer-spray", "magnetic-snow-cover"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -270,9 +267,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/de-icer-spray-1.svg", "alt": "Windshield De-Icer Spray bottle, product photo placeholder" },
-        { "src": "assets/img/products/de-icer-spray-2.svg", "alt": "De-icer being sprayed on an iced windshield, placeholder" },
-        { "src": "assets/img/products/de-icer-spray-3.svg", "alt": "De-icer label detail, placeholder" }
+        { "src": "assets/img/products/de-icer-spray-1.jpg", "alt": "Windshield De-Icer Spray, product illustration on a white background" },
+        { "src": "assets/img/products/de-icer-spray-2.jpg", "alt": "Windshield De-Icer Spray, illustration with product name" }
       ],
       "addons": ["electric-ice-scraper", "magnetic-snow-cover"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -309,9 +305,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/sun-frost-shade-1.svg", "alt": "Foldable Sun and Frost Shade, product photo placeholder" },
-        { "src": "assets/img/products/sun-frost-shade-2.svg", "alt": "Shade fitted to a windshield, placeholder" },
-        { "src": "assets/img/products/sun-frost-shade-3.svg", "alt": "Shade folded into its storage pouch, placeholder" }
+        { "src": "assets/img/products/sun-frost-shade-1.jpg", "alt": "Foldable Sun and Frost Shade, product illustration on a white background" },
+        { "src": "assets/img/products/sun-frost-shade-2.jpg", "alt": "Foldable Sun and Frost Shade, illustration with product name" }
       ],
       "addons": ["magnetic-snow-cover", "de-icer-spray"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -354,9 +349,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/cordless-tire-inflator-1.svg", "alt": "Cordless Tire Inflator, product photo placeholder" },
-        { "src": "assets/img/products/cordless-tire-inflator-2.svg", "alt": "Tire inflator attached to a car tire valve, placeholder" },
-        { "src": "assets/img/products/cordless-tire-inflator-3.svg", "alt": "Tire inflator display and buttons detail, placeholder" }
+        { "src": "assets/img/products/cordless-tire-inflator-1.jpg", "alt": "Cordless Tire Inflator, product illustration on a white background" },
+        { "src": "assets/img/products/cordless-tire-inflator-2.jpg", "alt": "Cordless Tire Inflator, illustration with product name" }
       ],
       "addons": ["digital-tire-pressure-gauge", "led-road-flares", "roadside-ready-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -399,9 +393,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/jump-starter-air-compressor-1.svg", "alt": "Jump Starter with Air Compressor, product photo placeholder" },
-        { "src": "assets/img/products/jump-starter-air-compressor-2.svg", "alt": "Jump starter clamps connected to a car battery, placeholder" },
-        { "src": "assets/img/products/jump-starter-air-compressor-3.svg", "alt": "Jump starter ports and gauge detail, placeholder" }
+        { "src": "assets/img/products/jump-starter-air-compressor-1.jpg", "alt": "Jump Starter with Air Compressor, product illustration on a white background" },
+        { "src": "assets/img/products/jump-starter-air-compressor-2.jpg", "alt": "Jump Starter with Air Compressor, illustration with product name" }
       ],
       "addons": ["magnetic-led-work-light", "led-road-flares", "window-breaker-seatbelt-cutter"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -439,9 +432,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/window-breaker-seatbelt-cutter-1.svg", "alt": "2-in-1 Window Breaker and Seatbelt Cutter, product photo placeholder" },
-        { "src": "assets/img/products/window-breaker-seatbelt-cutter-2.svg", "alt": "Seatbelt cutter blade in use, placeholder" },
-        { "src": "assets/img/products/window-breaker-seatbelt-cutter-3.svg", "alt": "Window breaker on a keychain, placeholder" }
+        { "src": "assets/img/products/window-breaker-seatbelt-cutter-1.jpg", "alt": "2-in-1 Window Breaker and Seatbelt Cutter, product illustration on a white background" },
+        { "src": "assets/img/products/window-breaker-seatbelt-cutter-2.jpg", "alt": "2-in-1 Window Breaker and Seatbelt Cutter, illustration with product name" }
       ],
       "addons": ["led-road-flares", "roadside-emergency-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -481,9 +473,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/led-road-flares-1.svg", "alt": "Rechargeable LED Road Flares 3-pack, product photo placeholder" },
-        { "src": "assets/img/products/led-road-flares-2.svg", "alt": "LED road flares placed behind a car on a roadside, placeholder" },
-        { "src": "assets/img/products/led-road-flares-3.svg", "alt": "LED road flare magnetic base and button detail, placeholder" }
+        { "src": "assets/img/products/led-road-flares-1.jpg", "alt": "Rechargeable LED Road Flares, 3-pack, product illustration on a white background" },
+        { "src": "assets/img/products/led-road-flares-2.jpg", "alt": "Rechargeable LED Road Flares, 3-pack, illustration with product name" }
       ],
       "addons": ["magnetic-led-work-light", "roadside-ready-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -520,9 +511,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/magnetic-led-work-light-1.svg", "alt": "Magnetic LED Work Light, product photo placeholder" },
-        { "src": "assets/img/products/magnetic-led-work-light-2.svg", "alt": "Work light stuck under an open car hood, placeholder" },
-        { "src": "assets/img/products/magnetic-led-work-light-3.svg", "alt": "Work light magnetic base detail, placeholder" }
+        { "src": "assets/img/products/magnetic-led-work-light-1.jpg", "alt": "Magnetic LED Work Light, product illustration on a white background" },
+        { "src": "assets/img/products/magnetic-led-work-light-2.jpg", "alt": "Magnetic LED Work Light, illustration with product name" }
       ],
       "addons": ["led-road-flares", "jump-starter-air-compressor"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -559,9 +549,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/roadside-emergency-kit-1.svg", "alt": "14-Piece Roadside Emergency Kit, product photo placeholder" },
-        { "src": "assets/img/products/roadside-emergency-kit-2.svg", "alt": "Emergency kit contents laid out, placeholder" },
-        { "src": "assets/img/products/roadside-emergency-kit-3.svg", "alt": "Emergency kit bag in a car trunk, placeholder" }
+        { "src": "assets/img/products/roadside-emergency-kit-1.jpg", "alt": "14-Piece Roadside Emergency Kit, product illustration on a white background" },
+        { "src": "assets/img/products/roadside-emergency-kit-2.jpg", "alt": "14-Piece Roadside Emergency Kit, illustration with product name" }
       ],
       "addons": ["window-breaker-seatbelt-cutter", "digital-tire-pressure-gauge"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -597,9 +586,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/digital-tire-pressure-gauge-1.svg", "alt": "Digital Tire Pressure Gauge, product photo placeholder" },
-        { "src": "assets/img/products/digital-tire-pressure-gauge-2.svg", "alt": "Pressure gauge checking a tire valve, placeholder" },
-        { "src": "assets/img/products/digital-tire-pressure-gauge-3.svg", "alt": "Pressure gauge display detail, placeholder" }
+        { "src": "assets/img/products/digital-tire-pressure-gauge-1.jpg", "alt": "Digital Tire Pressure Gauge, product illustration on a white background" },
+        { "src": "assets/img/products/digital-tire-pressure-gauge-2.jpg", "alt": "Digital Tire Pressure Gauge, illustration with product name" }
       ],
       "addons": ["cordless-tire-inflator"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -640,9 +628,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/cordless-car-vacuum-1.svg", "alt": "Cordless Handheld Car Vacuum, product photo placeholder" },
-        { "src": "assets/img/products/cordless-car-vacuum-2.svg", "alt": "Car vacuum cleaning between seats, placeholder" },
-        { "src": "assets/img/products/cordless-car-vacuum-3.svg", "alt": "Car vacuum attachments and filter detail, placeholder" }
+        { "src": "assets/img/products/cordless-car-vacuum-1.jpg", "alt": "Cordless Handheld Car Vacuum, product illustration on a white background" },
+        { "src": "assets/img/products/cordless-car-vacuum-2.jpg", "alt": "Cordless Handheld Car Vacuum, illustration with product name" }
       ],
       "addons": ["cleaning-gel-kit", "hanging-trash-can", "clean-cab-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -679,9 +666,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/cleaning-gel-kit-1.svg", "alt": "Cleaning Gel and Detailing Brush Kit, product photo placeholder" },
-        { "src": "assets/img/products/cleaning-gel-kit-2.svg", "alt": "Cleaning gel pressed into a dashboard vent, placeholder" },
-        { "src": "assets/img/products/cleaning-gel-kit-3.svg", "alt": "Detailing brushes laid out, placeholder" }
+        { "src": "assets/img/products/cleaning-gel-kit-1.jpg", "alt": "Cleaning Gel and Detailing Brush Kit, product illustration on a white background" },
+        { "src": "assets/img/products/cleaning-gel-kit-2.jpg", "alt": "Cleaning Gel and Detailing Brush Kit, illustration with product name" }
       ],
       "addons": ["cordless-car-vacuum", "hanging-trash-can"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -717,9 +703,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/hanging-trash-can-1.svg", "alt": "Hanging Car Trash Can, product photo placeholder" },
-        { "src": "assets/img/products/hanging-trash-can-2.svg", "alt": "Trash can hanging from a seat headrest, placeholder" },
-        { "src": "assets/img/products/hanging-trash-can-3.svg", "alt": "Trash can lid and strap detail, placeholder" }
+        { "src": "assets/img/products/hanging-trash-can-1.jpg", "alt": "Hanging Car Trash Can, product illustration on a white background" },
+        { "src": "assets/img/products/hanging-trash-can-2.jpg", "alt": "Hanging Car Trash Can, illustration with product name" }
       ],
       "addons": ["cleaning-gel-kit", "seat-gap-filler"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -755,9 +740,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/seat-gap-filler-1.svg", "alt": "Car Seat Gap Filler 2-pack, product photo placeholder" },
-        { "src": "assets/img/products/seat-gap-filler-2.svg", "alt": "Gap filler installed between a car seat and console, placeholder" },
-        { "src": "assets/img/products/seat-gap-filler-3.svg", "alt": "Gap filler seatbelt slot detail, placeholder" }
+        { "src": "assets/img/products/seat-gap-filler-1.jpg", "alt": "Car Seat Gap Filler, 2-pack, product illustration on a white background" },
+        { "src": "assets/img/products/seat-gap-filler-2.jpg", "alt": "Car Seat Gap Filler, 2-pack, illustration with product name" }
       ],
       "addons": ["hanging-trash-can", "cleaning-gel-kit"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -794,9 +778,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/memory-foam-seat-cushion-1.svg", "alt": "Memory Foam Seat Cushion, product photo placeholder" },
-        { "src": "assets/img/products/memory-foam-seat-cushion-2.svg", "alt": "Seat cushion on a car driver's seat, placeholder" },
-        { "src": "assets/img/products/memory-foam-seat-cushion-3.svg", "alt": "Seat cushion non-slip bottom detail, placeholder" }
+        { "src": "assets/img/products/memory-foam-seat-cushion-1.jpg", "alt": "Memory Foam Seat Cushion, product illustration on a white background" },
+        { "src": "assets/img/products/memory-foam-seat-cushion-2.jpg", "alt": "Memory Foam Seat Cushion, illustration with product name" }
       ],
       "addons": ["seat-gap-filler", "hanging-trash-can"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -833,9 +816,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/door-lock-striker-covers-1.svg", "alt": "Door Lock Striker Covers 4-pack, product photo placeholder" },
-        { "src": "assets/img/products/door-lock-striker-covers-2.svg", "alt": "Striker cover fitted on a car door latch, placeholder" },
-        { "src": "assets/img/products/door-lock-striker-covers-3.svg", "alt": "Striker cover close-up, placeholder" }
+        { "src": "assets/img/products/door-lock-striker-covers-1.jpg", "alt": "Door Lock Striker Covers, 4-pack, product illustration on a white background" },
+        { "src": "assets/img/products/door-lock-striker-covers-2.jpg", "alt": "Door Lock Striker Covers, 4-pack, illustration with product name" }
       ],
       "addons": ["faraday-key-fob-pouch"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -872,9 +854,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/faraday-key-fob-pouch-1.svg", "alt": "Faraday Key Fob Pouch 2-pack, product photo placeholder" },
-        { "src": "assets/img/products/faraday-key-fob-pouch-2.svg", "alt": "Car key fob going into a Faraday pouch, placeholder" },
-        { "src": "assets/img/products/faraday-key-fob-pouch-3.svg", "alt": "Faraday pouch closure detail, placeholder" }
+        { "src": "assets/img/products/faraday-key-fob-pouch-1.jpg", "alt": "Faraday Key Fob Pouch, 2-pack, product illustration on a white background" },
+        { "src": "assets/img/products/faraday-key-fob-pouch-2.jpg", "alt": "Faraday Key Fob Pouch, 2-pack, illustration with product name" }
       ],
       "addons": ["door-lock-striker-covers", "window-breaker-seatbelt-cutter"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKU]", "cost": null }
@@ -911,9 +892,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/winter-survival-kit-1.svg", "alt": "Winter Survival Kit with ice scraper, snow cover and de-icer, placeholder" },
-        { "src": "assets/img/products/winter-survival-kit-2.svg", "alt": "Winter kit items in use on a frosty car, placeholder" },
-        { "src": "assets/img/products/winter-survival-kit-3.svg", "alt": "Winter kit items laid out, placeholder" }
+        { "src": "assets/img/products/winter-survival-kit-1.jpg", "alt": "Winter Survival Kit, product illustration on a white background" },
+        { "src": "assets/img/products/winter-survival-kit-2.jpg", "alt": "Winter Survival Kit, illustration with product name" }
       ],
       "addons": ["snow-brush-ice-scraper", "sun-frost-shade"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }
@@ -949,9 +929,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/roadside-ready-kit-1.svg", "alt": "Roadside Ready Kit with tire inflator, window breaker and road flares, placeholder" },
-        { "src": "assets/img/products/roadside-ready-kit-2.svg", "alt": "Roadside kit in use at night, placeholder" },
-        { "src": "assets/img/products/roadside-ready-kit-3.svg", "alt": "Roadside kit items laid out, placeholder" }
+        { "src": "assets/img/products/roadside-ready-kit-1.jpg", "alt": "Roadside Ready Kit, product illustration on a white background" },
+        { "src": "assets/img/products/roadside-ready-kit-2.jpg", "alt": "Roadside Ready Kit, illustration with product name" }
       ],
       "addons": ["digital-tire-pressure-gauge", "magnetic-led-work-light"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }
@@ -987,9 +966,8 @@
       ],
       "video": "",
       "images": [
-        { "src": "assets/img/products/clean-cab-kit-1.svg", "alt": "Clean Cab Kit with vacuum, cleaning gel and trash can, placeholder" },
-        { "src": "assets/img/products/clean-cab-kit-2.svg", "alt": "Clean cab kit in use inside a car, placeholder" },
-        { "src": "assets/img/products/clean-cab-kit-3.svg", "alt": "Clean cab kit items laid out, placeholder" }
+        { "src": "assets/img/products/clean-cab-kit-1.jpg", "alt": "Clean Cab Kit, product illustration on a white background" },
+        { "src": "assets/img/products/clean-cab-kit-2.jpg", "alt": "Clean Cab Kit, illustration with product name" }
       ],
       "addons": ["seat-gap-filler", "memory-foam-seat-cushion"],
       "supplier": { "name": "[CJdropshipping or Doba]", "sku": "[SUPPLIER SKUs for each item]", "cost": null }

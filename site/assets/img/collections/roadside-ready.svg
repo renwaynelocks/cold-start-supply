@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Roadside Ready placeholder image">
-<rect width="600" height="600" fill="#CFE8FF"/>
-<rect x="20" y="20" rx="14" width="250" height="38" fill="#FF6B1A"/>
-<text x="145" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#0B1F33" letter-spacing="2">PLACEHOLDER IMAGE</text>
-<g transform="translate(200 150) scale(2)" fill="none" stroke="#0B1F33" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12L92 86H8z"/><path d="M50 40v22M50 72v2"/></g>
-</svg>

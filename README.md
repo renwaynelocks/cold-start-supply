@@ -42,7 +42,8 @@ Bundle savings are **calculated** (sum of component prices − kit price), so th
 After editing, run:
 
 ```bash
-node tools/build.mjs        # placeholder images, sitemap.xml, robots.txt, Shopify CSV, theme CSS
+node tools/images.mjs       # product + collection illustrations (JPG, needs Playwright)
+node tools/build.mjs        # hero/favicon, sitemap.xml, robots.txt, Shopify CSV, theme CSS
 node tools/build.mjs --og   # also renders the social share image (needs Playwright)
 ```
 
@@ -74,7 +75,7 @@ cold-start-supply/
 │       ├── js/core.js             header, footer, cart drawer, cookie banner, helpers
 │       ├── js/tracking.js         Meta Pixel + CAPI, TikTok, GA4 slots (consent-gated)
 │       ├── js/pages/*.js          one script per page type
-│       └── img/                   hero, favicon, OG image, placeholder product/collection SVGs
+│       └── img/                   hero, favicon, OG image, product/collection illustrations (JPG)
 ├── server/meta-capi-worker.js     Meta Conversions API relay (Cloudflare Worker)
 ├── shopify/
 │   ├── products_import.csv        generated from store.json (drafts)
@@ -89,7 +90,7 @@ cold-start-supply/
 │       ├── assets/    theme.css (generated), theme.js
 │       ├── config/    settings_schema.json, settings_data.json
 │       └── locales/   en.default.json
-└── tools/build.mjs
+└── tools/                       build.mjs, images.mjs + product-art.mjs (illustrations), fonts/ (Barlow, OFL)
 ```
 
 ## 4. What's honest by design
