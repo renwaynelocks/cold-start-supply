@@ -15,6 +15,9 @@
   var fmt = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
   CS.money = function (n) { return fmt.format(Math.round((Number(n) || 0) * 100) / 100); };
   CS.round = function (n) { return Math.round(n * 100) / 100; };
+  /* Money math runs in whole cents so sums never drift (0.1 + 0.2 problems). */
+  CS.cents = function (n) { var c = Math.round(Number(n) * 100); return isFinite(c) ? c : 0; };
+  CS.fromCents = function (c) { return c / 100; };
   CS.esc = function (s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -41,18 +44,20 @@
     CS._loading = fetch('data/store.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
-        d.bySlug = {};
-        d.colBySlug = {};
+        // Null-prototype maps: ?p=constructor or ?c=__proto__ must not match anything
+        d.bySlug = Object.create(null);
+        d.colBySlug = Object.create(null);
         d.products.forEach(function (p) { d.bySlug[p.slug] = p; });
         d.collections.forEach(function (c) { d.colBySlug[c.slug] = c; });
-        // Real bundle savings = sum of component prices − bundle price
+        // Real bundle savings = sum of component prices − bundle price, computed in cents
+        // from the same price data, so the numbers can't drift from the prices.
         d.products.forEach(function (p) {
           if (p.type !== 'bundle') return;
-          var sum = (p.components || []).reduce(function (s, slug) {
-            var c = d.bySlug[slug]; return s + (c ? c.price : 0);
+          var sumCents = (p.components || []).reduce(function (s, slug) {
+            var c = d.bySlug[slug]; return s + (c ? CS.cents(c.price) : 0);
           }, 0);
-          p.separateTotal = CS.round(sum);
-          p.savings = CS.round(sum - p.price);
+          p.separateTotal = CS.fromCents(sumCents);
+          p.savings = CS.fromCents(sumCents - CS.cents(p.price));
         });
         CS.data = d;
         return d;
@@ -61,6 +66,10 @@
   };
 
   CS.product = function (slug) { return CS.data && CS.data.bySlug[slug]; };
+  /* The one savings line used everywhere: "Save $X.XX vs. separately" ('' if no real saving) */
+  CS.saveText = function (p) {
+    return p && p.type === 'bundle' && p.savings > 0 ? 'Save ' + CS.money(p.savings) + ' vs. separately' : '';
+  };
   CS.unitPrice = function (p) { return p.price; };
   CS.trackItem = function (p, variant, qty) {
     var col = CS.data.colBySlug[p.collection];
@@ -191,6 +200,8 @@
     var b = s.seasonBanner || {};
     if (!b.enabled || sessionStorage.getItem(BANNER_KEY) === '1') { el.remove(); return; }
     el.className = 'season-banner';
+    el.setAttribute('role', 'region');
+    el.setAttribute('aria-label', 'Announcement');
     el.innerHTML = '<div class="container"><p class="season-banner__text" style="margin:0">' + CS.esc(b.text) +
       (b.link ? ' <a href="' + CS.esc(b.link) + '">' + CS.esc(b.linkText || 'Shop now') + '</a>' : '') +
       '</p><button class="season-banner__close" type="button" aria-label="Close banner">&times;</button></div>';
@@ -261,9 +272,9 @@
         '<p>' + CS.esc(s.tagline) + ' Practical car gear for winter mornings, roadside surprises and a clean cab. Gear we test before we sell.</p>' +
         '<p>Questions? <a data-s-mailto href="#"></a><br><span class="small">' + CS.esc(s.supportHours) + '</span></p>' +
         '<div class="socials">' + socials + '</div></div>' +
-        '<div><h3>Shop</h3><ul>' + CS.data.collections.map(function (c) { return '<li><a href="' + CS.collectionUrl(c.slug) + '">' + CS.esc(c.name) + '</a></li>'; }).join('') + '<li><a href="collection.html?c=all">Shop all</a></li></ul></div>' +
-        '<div><h3>Help</h3><ul><li><a href="faq.html">FAQ</a></li><li><a href="track-order.html">Track your order</a></li><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-policy.html">Returns Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div>' +
-        '<div><h3>Company</h3><ul><li><a href="about.html">About</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="links.html">Links</a></li></ul></div>' +
+        '<div><h2>Shop</h2><ul>' + CS.data.collections.map(function (c) { return '<li><a href="' + CS.collectionUrl(c.slug) + '">' + CS.esc(c.name) + '</a></li>'; }).join('') + '<li><a href="collection.html?c=all">Shop all</a></li></ul></div>' +
+        '<div><h2>Help</h2><ul><li><a href="faq.html">FAQ</a></li><li><a href="track-order.html">Track your order</a></li><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-policy.html">Returns Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div>' +
+        '<div><h2>Company</h2><ul><li><a href="about.html">About</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="links.html">Links</a></li></ul></div>' +
         '</div>' + bottom + '</div>';
     }
   }
@@ -289,8 +300,23 @@
 
   /* ---------------- cart ---------------- */
   var cart = (CS.cart = {});
+  /* Stored cart is untrusted (old versions, hand edits): keep only known products,
+     whole quantities 1–99 and a variant the product actually offers. */
   cart.get = function () {
-    try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { return []; }
+    var raw;
+    try { raw = JSON.parse(localStorage.getItem(CART_KEY)); } catch (e) { raw = null; }
+    if (!Array.isArray(raw)) return [];
+    return raw.map(function (i) {
+      if (!i || typeof i.slug !== 'string') return null;
+      var p = CS.product(i.slug);
+      if (CS.data && !p) return null;
+      var qty = Math.floor(Number(i.qty));
+      if (!isFinite(qty) || qty < 1) return null;
+      var variant = typeof i.variant === 'string' ? i.variant : '';
+      if (p && p.options && p.options.values.indexOf(variant) === -1) variant = p.options.values[0];
+      if (p && !p.options) variant = '';
+      return { slug: i.slug, variant: variant, qty: Math.min(99, qty) };
+    }).filter(Boolean);
   };
   cart.save = function (items) {
     localStorage.setItem(CART_KEY, JSON.stringify(items));
@@ -301,34 +327,41 @@
     return cart.get().map(function (it) {
       var p = CS.product(it.slug);
       if (!p) return null;
-      return { key: cart.key(it.slug, it.variant), slug: it.slug, variant: it.variant, qty: it.qty, product: p, unit: p.price, total: CS.round(p.price * it.qty) };
+      var totalCents = CS.cents(p.price) * it.qty;
+      return { key: cart.key(it.slug, it.variant), slug: it.slug, variant: it.variant, qty: it.qty, product: p, unit: p.price, totalCents: totalCents, total: CS.fromCents(totalCents) };
     }).filter(Boolean);
   };
-  cart.subtotal = function () { return CS.round(cart.lines().reduce(function (s, l) { return s + l.total; }, 0)); };
+  cart.subtotalCents = function () { return cart.lines().reduce(function (s, l) { return s + l.totalCents; }, 0); };
+  cart.subtotal = function () { return CS.fromCents(cart.subtotalCents()); };
   cart.count = function () { return cart.get().reduce(function (n, i) { return n + i.qty; }, 0); };
   cart.add = function (slug, variant, qty, opts) {
     var p = CS.product(slug);
     if (!p) return;
-    qty = Math.max(1, parseInt(qty, 10) || 1);
-    if (p.options && !variant) variant = p.options.values[0];
+    qty = Math.min(99, Math.max(1, parseInt(qty, 10) || 1));
+    if (p.options && p.options.values.indexOf(variant) === -1) variant = p.options.values[0];
+    if (!p.options) variant = '';
     var items = cart.get();
     var k = cart.key(slug, variant);
     var found = items.find(function (i) { return cart.key(i.slug, i.variant) === k; });
     if (found) found.qty = Math.min(99, found.qty + qty); else items.push({ slug: slug, variant: variant || '', qty: qty });
     cart.save(items);
-    window.CSTrack.event('add_to_cart', { value: p.price * qty, currency: 'USD', items: [CS.trackItem(p, variant, qty)] });
+    window.CSTrack.event('add_to_cart', { value: CS.fromCents(CS.cents(p.price) * qty), currency: 'USD', items: [CS.trackItem(p, variant, qty)] });
     if (!(opts && opts.silent)) cart.open();
   };
   cart.setQty = function (key, qty) {
     var items = cart.get();
+    qty = Math.floor(Number(qty));
+    if (!isFinite(qty)) return;
     items.forEach(function (i) { if (cart.key(i.slug, i.variant) === key) i.qty = Math.max(0, Math.min(99, qty)); });
     cart.save(items.filter(function (i) { return i.qty > 0; }));
   };
   cart.clear = function () { cart.save([]); };
+  /* Free-shipping rule: the ONE threshold is settings.freeShippingThreshold (store.json).
+     Cart bar, checkout, banner copy and policy pages all read it from there. */
   cart.shipping = function (subtotal) {
-    var s = CS.data.settings;
-    if (subtotal <= 0) return 0;
-    return subtotal >= s.freeShippingThreshold ? 0 : s.flatShippingRate;
+    var s = CS.data.settings, c = CS.cents(subtotal);
+    if (c <= 0) return 0;
+    return c >= CS.cents(s.freeShippingThreshold) ? 0 : s.flatShippingRate;
   };
   cart.trackPayload = function () {
     var lines = cart.lines();
@@ -382,6 +415,7 @@
       if (b.hasAttribute('data-dec')) cart.setQty(key, lineQty(key) - 1);
       if (b.hasAttribute('data-remove')) cart.setQty(key, 0);
       if (b.hasAttribute('data-addon')) cart.add(b.getAttribute('data-addon'), null, 1, { silent: true });
+      if (b.hasAttribute('data-close-cart')) cart.close();
     });
   }
   function lineQty(key) {
@@ -390,11 +424,11 @@
   }
 
   CS.shipBar = function (subtotal) {
-    var t = CS.data.settings.freeShippingThreshold;
-    var pct = Math.min(100, Math.round((subtotal / t) * 100));
-    var left = CS.round(t - subtotal);
-    var text = left > 0
-      ? 'You\'re <strong>' + CS.money(left) + '</strong> away from free US shipping.'
+    var tc = CS.cents(CS.data.settings.freeShippingThreshold), sc = Math.max(0, CS.cents(subtotal));
+    var pct = tc > 0 ? Math.min(100, Math.floor((sc / tc) * 100)) : 100;
+    var leftCents = tc - sc;
+    var text = leftCents > 0
+      ? 'You\'re <strong>' + CS.money(CS.fromCents(leftCents)) + '</strong> away from free US shipping.'
       : '<strong>Free US shipping unlocked.</strong> Nice.';
     return '<div class="ship-bar"><p class="ship-bar__text">' + text + '</p><div class="ship-bar__track" role="progressbar" aria-label="Progress to free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><div class="ship-bar__fill" style="width:' + pct + '%"></div></div></div>';
   };
@@ -439,7 +473,7 @@
     foot.innerHTML = '<div class="subtotal"><span>Subtotal</span><span>' + CS.money(sub) + '</span></div>' +
       '<p class="tax-note">Shipping and sales tax are calculated at checkout.</p>' +
       '<a class="btn btn-primary btn-block" href="checkout.html">Checkout</a>' +
-      '<p class="small" style="text-align:center;margin:10px 0 0"><button class="link-btn" type="button" onclick="CS.cart.close()">Keep shopping</button></p>';
+      '<p class="small" style="text-align:center;margin:10px 0 0"><button class="link-btn" type="button" data-close-cart>Keep shopping</button></p>';
   };
 
   /* ---------------- shared renderers ---------------- */
@@ -451,10 +485,10 @@
       : '<button class="btn btn-secondary btn-sm btn-block" type="button" data-add="' + CS.esc(p.slug) + '" aria-label="Add ' + CS.esc(p.name) + ' to cart">Add to cart</button>';
     return '<article class="card">' +
       '<a class="card__media" href="' + CS.productUrl(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + CS.esc(img.src) + '" alt="' + CS.esc(img.alt) + '" width="600" height="600" loading="lazy" decoding="async">' +
-      (p.type === 'bundle' && p.savings > 0 ? '<span class="card__badge card__badge--save">Kit · Save ' + CS.money(p.savings) + '</span>' : '') + '</a>' +
+      (p.type === 'bundle' && p.savings > 0 ? '<span class="card__badge card__badge--save">Kit</span>' : '') + '</a>' +
       '<div class="card__body"><h3 class="card__title"><a href="' + CS.productUrl(p.slug) + '">' + CS.esc(p.name) + '</a></h3>' +
       '<div class="card__price">' + CS.money(p.price) + '</div>' +
-      (p.type === 'bundle' && p.savings > 0 ? '<div class="card__save">' + CS.money(p.savings) + ' less than buying separately</div>' : '') +
+      (CS.saveText(p) ? '<div class="card__save">' + CS.saveText(p) + '</div>' : '') +
       '<div class="card__actions">' + action + '</div></div></article>';
   };
 
@@ -463,7 +497,7 @@
     return '<article class="bundle-card"><a class="bundle-card__media" href="' + CS.productUrl(p.slug) + '" tabindex="-1" aria-hidden="true"><img src="' + CS.esc(img.src) + '" alt="' + CS.esc(img.alt) + '" width="800" height="600" loading="lazy" decoding="async"></a>' +
       '<div class="bundle-card__body"><h3><a href="' + CS.productUrl(p.slug) + '" style="text-decoration:none">' + CS.esc(p.name) + '</a></h3>' +
       '<ul class="bundle-card__list">' + (p.components || []).map(function (s) { var c = CS.product(s); return c ? '<li>' + CS.esc(c.name) + '</li>' : ''; }).join('') + '</ul>' +
-      '<div class="bundle-card__price"><strong>' + CS.money(p.price) + '</strong>' + (p.savings > 0 ? '<span class="save-pill">Save ' + CS.money(p.savings) + ' vs. separately</span>' : '') + '</div>' +
+      '<div class="bundle-card__price"><strong>' + CS.money(p.price) + '</strong>' + (CS.saveText(p) ? '<span class="save-pill">' + CS.saveText(p) + '</span>' : '') + '</div>' +
       (p.options ? '<a class="btn btn-primary" href="' + CS.productUrl(p.slug) + '">Choose ' + CS.esc(p.options.name.toLowerCase()) + '</a>' : '<button class="btn btn-primary" type="button" data-add="' + CS.esc(p.slug) + '">Add kit to cart</button>') +
       '</div></article>';
   };
@@ -482,8 +516,7 @@
     }
     var yt = url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
     if (yt) {
-      return '<div class="' + cls + '"><button type="button" class="video-slot__ph" style="background:none;border:0;color:inherit;width:100%;height:100%" ' +
-        'onclick="this.outerHTML=\'<iframe src=&quot;https://www.youtube-nocookie.com/embed/' + yt[1] + '?autoplay=1&amp;rel=0&quot; title=&quot;Product video&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>\'">' +
+      return '<div class="' + cls + '"><button type="button" class="video-slot__ph" style="background:none;border:0;color:inherit;width:100%;height:100%" data-yt="' + yt[1] + '">' +
         I.play + '<strong>Play video</strong></button></div>';
     }
     return '<div class="' + cls + '"><div class="video-slot__ph"><a href="' + CS.esc(url) + '" target="_blank" rel="noopener" style="color:inherit">Watch the video</a></div></div>';
@@ -521,6 +554,16 @@
   /* ---------------- newsletter + quick-add delegation ---------------- */
   function wireGlobal() {
     document.addEventListener('click', function (e) {
+      var yt = e.target.closest('[data-yt]');
+      if (yt && /^[\w-]{11}$/.test(yt.getAttribute('data-yt'))) {
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + yt.getAttribute('data-yt') + '?autoplay=1&rel=0';
+        f.title = 'Product video';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture';
+        f.allowFullscreen = true;
+        yt.replaceWith(f);
+        return;
+      }
       var b = e.target.closest('[data-add]');
       if (b && !b.closest('#cart-drawer')) { e.preventDefault(); cart.add(b.getAttribute('data-add'), b.getAttribute('data-variant'), 1); }
     });
@@ -529,7 +572,15 @@
       if (!f) return;
       e.preventDefault();
       var msg = f.parentNode.querySelector('.signup__msg') || f.appendChild(document.createElement('p'));
-      var email = f.querySelector('input[type="email"]').value.trim();
+      var input = f.querySelector('input[type="email"]');
+      var email = input.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+        msg.textContent = 'Enter a valid email address, like name@domain.com.';
+        input.setAttribute('aria-invalid', 'true');
+        input.focus();
+        return;
+      }
+      input.removeAttribute('aria-invalid');
       var endpoint = CS.data.settings.forms.newsletterEndpoint;
       if (!endpoint) { msg.textContent = 'You\'re on the list. (Preview: signup is not connected yet.)'; f.reset(); return; }
       fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, source: location.pathname }) })

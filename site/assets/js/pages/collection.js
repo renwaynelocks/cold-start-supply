@@ -54,6 +54,7 @@ CS.onPage = function (d) {
     '<div class="sort"><label for="sort">Sort</label><select id="sort">' +
     '<option value="featured">Featured</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option><option value="name">Name, A–Z</option>' +
     '</select></div></div>' +
+    '<h2 class="visually-hidden">Products</h2>' +
     '<p class="result-count" id="count" aria-live="polite"></p>' +
     '<div class="grid grid--4" id="grid"></div>' +
     '</div>';

@@ -80,7 +80,7 @@
       ' | capi=' + (cfg.metaCapiEndpoint ? 'on' : 'no endpoint');
     el.innerHTML = '<button type="button" id="debug-clear">clear</button><b>Tracking debug</b><div>' + status + '</div>' +
       list.map(function (e) {
-        return '<div><b>' + e.t + ' ' + e.name + '</b> ' + escapeHtml(JSON.stringify(e.data)) + '</div>';
+        return '<div><b>' + escapeHtml(e.t + ' ' + e.name) + '</b> ' + escapeHtml(JSON.stringify(e.data)) + '</div>';
       }).join('');
     document.getElementById('debug-clear').onclick = function () { sessionStorage.removeItem(LOG_KEY); renderPanel(); };
   }

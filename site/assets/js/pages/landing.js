@@ -15,7 +15,7 @@ CS.onPage = function (d) {
   root.innerHTML =
     '<div style="margin-top:16px">' + CS.videoSlot(p.video, { vertical: true, autoplay: true }) + '</div>' +
     '<h1>' + CS.esc(p.name) + '</h1>' +
-    '<p class="lp__price">' + CS.money(p.price) + (p.type === 'bundle' && p.savings > 0 ? ' <span class="save-pill">Save ' + CS.money(p.savings) + ' vs. separately</span>' : '') + '</p>' +
+    '<p class="lp__price">' + CS.money(p.price) + (CS.saveText(p) ? ' <span class="save-pill">' + CS.saveText(p) + '</span>' : '') + '</p>' +
     '<ul class="benefits">' + p.benefits.slice(0, 3).map(function (b) { return '<li>' + CS.icons.check + '<span>' + CS.esc(b) + '</span></li>'; }).join('') + '</ul>' +
     variants +
     (p.battery ? CS.safetyNote() : '') +

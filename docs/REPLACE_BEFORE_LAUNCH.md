@@ -43,7 +43,7 @@ grep -rno '\[[^]]*\]' site/*.html site/data/store.json shopify/theme | grep -v '
 
 | Placeholder | Where |
 |---|---|
-| `[X–Y business days]` processing and delivery windows | store.json `processingTime`, `shippingWindow`; theme settings; Why Cold Start block in `index.json`; product FAQ blocks; policy pages |
+| `[X–Y business days]` processing time (delivery window is now "3–7 business days for US-stocked items, 7–15 for imported items": confirm it with your supplier) | store.json `processingTime` (and `shippingWindow` if delivery changes); theme settings; Why Cold Start block in `index.json`; product FAQ blocks; policy pages |
 | `[warehouse location]` | store.json `shipsFrom` |
 | `$50` free-shipping threshold, `$5.99` flat rate | store.json; theme settings; Shopify shipping rates (must all match) |
 | `[all 50 states / contiguous 48 states only]`, PO box / APO note | shipping-policy.html |

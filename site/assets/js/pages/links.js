@@ -7,7 +7,7 @@ CS.onPage = function (d) {
 
   function item(p) {
     var img = CS.mainImage(p);
-    var sub = p.type === 'bundle' && p.savings > 0 ? 'Save ' + CS.money(p.savings) + ' vs. separately' : (CS.data.colBySlug[p.collection] || {}).name;
+    var sub = CS.saveText(p) || (CS.data.colBySlug[p.collection] || {}).name;
     return '<li><a class="lib__item" href="' + CS.productUrl(p.slug) + '&utm_source=bio">' +
       '<img src="' + CS.esc(img.src) + '" alt="" width="64" height="64" loading="lazy">' +
       '<div><strong>' + CS.esc(p.name) + '</strong><span>' + CS.esc(sub) + '</span></div>' +

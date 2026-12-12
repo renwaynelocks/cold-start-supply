@@ -5,6 +5,7 @@ CS.onPage = function (d) {
   var root = CS.$('#upsell');
   var order = null;
   try { order = JSON.parse(sessionStorage.getItem('css_last_order')); } catch (e) {}
+  if (!order || !Array.isArray(order.lines)) order = null;
   CS.seo({ title: 'Order received | Cold Start Supply', noindex: true });
 
   if (!order) {
@@ -32,7 +33,7 @@ CS.onPage = function (d) {
   }
 
   var img = CS.mainImage(offer);
-  var savings = offer.type === 'bundle' && offer.savings > 0 ? '<p><span class="save-pill">Kit price saves ' + CS.money(offer.savings) + ' vs. buying separately</span></p>' : '';
+  var savings = CS.saveText(offer) ? '<p><span class="save-pill">' + CS.saveText(offer) + '</span></p>' : '';
   var variantPick = offer.options ? '<div class="field"><label for="offer-variant">' + CS.esc(offer.options.name) + '</label><select id="offer-variant">' +
     offer.options.values.map(function (v) { return '<option>' + CS.esc(v) + '</option>'; }).join('') + '</select></div>' : '';
 

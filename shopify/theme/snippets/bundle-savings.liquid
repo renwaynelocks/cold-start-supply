@@ -12,8 +12,8 @@
 -%}
 {%- if parts and savings > 0 -%}
   {%- case style -%}
-    {%- when 'badge' -%}<span class="card__badge card__badge--save">Kit · Save {{ savings | money }}</span>
-    {%- when 'text' -%}<div class="card__save">{{ savings | money }} less than buying separately</div>
+    {%- when 'badge' -%}<span class="card__badge card__badge--save">Kit</span>
+    {%- when 'text' -%}<div class="card__save">Save {{ savings | money }} vs. separately</div>
     {%- else -%}<span class="save-pill">Save {{ savings | money }} vs. separately</span>
   {%- endcase -%}
 {%- endif -%}

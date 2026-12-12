@@ -13,7 +13,7 @@ CS.onPage = function (d) {
 
   var sub = CS.cart.subtotal();
   var ship = CS.cart.shipping(sub);
-  var total = CS.round(sub + ship);
+  var total = CS.fromCents(CS.cents(sub) + CS.cents(ship));
 
   root.innerHTML =
     '<div class="checkout">' +
